@@ -1,0 +1,7 @@
+preview/
+plan/
+_preview.html
+*.zip
+index.html
+assets/photos/*.png
+__pycache__/

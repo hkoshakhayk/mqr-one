@@ -1,0 +1,1218 @@
+<title>MQR · مقر</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="MQR · مقر — the headquarters for people who could work anywhere, and choose to work here. An invitation-only, 24/7 workspace at U Walk, Riyadh.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F4F3F7">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/app-icons/MQR_app-icon_light_32.png">
+<link rel="icon" type="image/svg+xml" href="assets/app-icons/MQR_app-icon_light.svg">
+<link rel="apple-touch-icon" href="assets/app-icons/MQR_app-icon_dark_180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout concept: daylight on Linen. The page is the walk from the U Walk door to your desk:
+   arrive (hero) → the idea → the rooms → walk the floor (live plan) → the people → visit.
+   Ink is kept for one closing room (footer); Purple for the invitation band.
+   8px grid · radii 8 / 4 · MQR Brand Manual v1.0 (28 Nov 2026). */
+:root{
+  --ink:#14101F; --ink-2:#1F1833; --ink-3:#262040; --ink-line:#2A2140;
+  --white:#FFFFFF; --linen:#F4F3F7; --linen-2:#EEEBF6; --linen-line:#DCD6E8; --mist:#E6E1F2;
+  --purple:#4C1D95; --purple-hi:#5B25AE; --lavender:#6A5BB8; --lav-tint:#C4B5FD; --lav-wash:#F1EDFB;
+  --gold:#E3C75A; --gold-dk:#B8962E; --signal:#8B5CF6;
+  --muted-dk:#B9B3CC; --body:#3F3A52; --muted:#5A5470;
+  --f-lat:"Sora", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --f-ar:"IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --f-text:var(--f-lat);
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s6:48px; --s8:64px; --s12:96px;
+  --wrap:1200px;
+  --shadow:0 1px 2px rgba(20,16,31,.04), 0 8px 24px -8px rgba(76,29,149,.12);
+  --shadow-lg:0 2px 4px rgba(20,16,31,.04), 0 24px 48px -16px rgba(76,29,149,.22);
+  color-scheme:light;
+}
+html[lang="ar"]{ --f-text:var(--f-ar); }
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} *,*::before,*::after{animation:none!important; transition:none!important} }
+body{background:var(--linen); color:var(--ink); font-family:var(--f-text); font-size:16px; line-height:1.6; margin:0}
+html[lang="ar"] body{font-size:17px; line-height:1.75}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:60; background:var(--white)}
+img{max-width:100%; display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--purple); outline-offset:3px; border-radius:4px}
+.on-dark :focus-visible{outline-color:var(--signal)}
+html[lang="en"] [lang="ar"]:not(html), html[lang="ar"] [lang="en"]:not(html){display:none!important}
+
+.wrap{max-width:var(--wrap); margin-inline:auto; padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px))}
+@media (min-width:720px){ .wrap{padding-left:max(32px, env(safe-area-inset-left,0px)); padding-right:max(32px, env(safe-area-inset-right,0px))} }
+
+h1,h2,h3{margin:0; font-weight:700; letter-spacing:-0.01em; text-wrap:balance; line-height:1.12}
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3{font-weight:600; letter-spacing:0; line-height:1.35}
+h1{font-size:clamp(40px, 6.2vw, 80px)}
+h2{font-size:clamp(30px, 4vw, 50px); color:var(--lavender)}
+h3{font-size:clamp(19px, 2vw, 22px); font-weight:600}
+html[lang="ar"] h1{font-size:clamp(42px, 6.6vw, 84px)}
+p{margin:0}
+.lede{font-size:clamp(17px, 1.6vw, 20px); max-width:58ch; color:var(--body)}
+html[lang="ar"] .lede{font-size:clamp(18px, 1.75vw, 22px)}
+.muted{color:var(--muted)}
+.kicker{font-family:var(--f-mono); font-weight:500; font-size:12px; letter-spacing:.14em; text-transform:uppercase; display:flex; gap:var(--s1); align-items:center; flex-wrap:wrap; color:var(--lavender)}
+.node{width:8px; height:8px; border-radius:50%; background:var(--gold); flex:none; display:inline-block}
+.mono{font-family:var(--f-mono); font-weight:500; font-variant-numeric:tabular-nums}
+
+section{padding-block:var(--s12); scroll-margin-top:72px}
+@media (max-width:719px){ section{padding-block:var(--s8)} }
+.bg-white{background:var(--white)}
+.bg-linen{background:var(--linen)}
+.bg-wash{background:linear-gradient(180deg, var(--lav-wash), var(--linen))}
+.sec-head{display:grid; gap:var(--s2); margin-bottom:var(--s6); max-width:760px}
+
+/* preview bar */
+.draftbar{background:var(--ink); color:var(--gold)}
+.draftbar .wrap{display:flex; gap:var(--s2); justify-content:space-between; align-items:center; padding-block:7px; font-family:var(--f-mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase}
+.draftbar span:last-child{color:var(--muted-dk)}
+
+/* header */
+header.site{position:sticky; top:env(safe-area-inset-top,0px); z-index:50; background:color-mix(in srgb, var(--white) 88%, transparent); backdrop-filter:saturate(1.4) blur(12px); -webkit-backdrop-filter:saturate(1.4) blur(12px); border-bottom:1px solid var(--linen-line)}
+header.site .wrap{display:flex; align-items:center; justify-content:space-between; gap:var(--s3); min-height:72px}
+.brand{display:flex; align-items:center; text-decoration:none; flex:none}
+.brand img{height:58px; width:auto}
+nav.primary{display:flex; gap:var(--s3); align-items:center}
+nav.primary a{color:var(--muted); text-decoration:none; font-size:14px; transition:color .2s}
+nav.primary a:hover{color:var(--purple)}
+.hdr-actions{display:flex; gap:var(--s1); align-items:center}
+.lang{font-family:var(--f-ar); font-size:15px; background:var(--white); color:var(--ink); border:1.5px solid var(--linen-line); border-radius:8px; padding:8px 14px; cursor:pointer; min-height:40px}
+html[lang="ar"] .lang{font-family:var(--f-lat); font-size:13px}
+.lang:hover{border-color:var(--purple)}
+@media (max-width:1023px){ nav.primary{display:none} }
+@media (max-width:479px){ .brand img{height:48px} .hdr-actions .btn{display:none} }
+
+/* buttons */
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; font:inherit; font-weight:600; font-size:15px; text-decoration:none; border-radius:8px; padding:12px 20px; min-height:44px; cursor:pointer; border:1.5px solid transparent; transition:transform .15s, background-color .2s, border-color .2s, box-shadow .2s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--purple); color:var(--white); box-shadow:0 8px 20px -8px rgba(76,29,149,.55)}
+.btn-primary:hover{background:var(--purple-hi)}
+.btn-ghost{background:var(--white); color:var(--ink); border-color:var(--ink)}
+.btn-ghost:hover{border-color:var(--purple); color:var(--purple)}
+.btn svg{width:18px; height:18px}
+html[dir="rtl"] .btn .arrow{transform:scaleX(-1)}
+
+/* HERO — light, inviting */
+.hero{position:relative; overflow:hidden; padding-block:var(--s12) var(--s8); isolation:isolate; background:var(--white)}
+.hero::before{content:""; position:absolute; inset:0; z-index:-2; background:url("assets/pattern/MQR_Pattern_Linen_2400.svg") center/1200px auto repeat}
+.hero::after{content:""; position:absolute; inset:0; z-index:-1;
+  background:
+    radial-gradient(60% 70% at 78% 40%, rgba(196,181,253,.45), transparent 70%),
+    radial-gradient(70% 90% at 18% 40%, var(--white) 40%, rgba(255,255,255,.75) 65%, transparent 90%),
+    linear-gradient(to bottom, transparent 75%, var(--linen))}
+html[dir="rtl"] .hero::after{background:
+    radial-gradient(60% 70% at 22% 40%, rgba(196,181,253,.45), transparent 70%),
+    radial-gradient(70% 90% at 82% 40%, var(--white) 40%, rgba(255,255,255,.75) 65%, transparent 90%),
+    linear-gradient(to bottom, transparent 75%, var(--linen))}
+.hero-grid{display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:var(--s6); align-items:center}
+@media (max-width:899px){ .hero-grid{grid-template-columns:1fr} .hero-visual{max-width:520px; margin-inline:auto; width:100%} }
+.hero-copy{display:grid; gap:var(--s3); min-width:0}
+.hero h1{color:var(--ink)}
+.hero h1 .name{color:var(--lavender)}
+.cta-row{display:flex; gap:var(--s2); flex-wrap:wrap; margin-top:var(--s1)}
+.status{display:flex; flex-wrap:wrap; gap:var(--s1); margin-top:var(--s1)}
+.chip{font-family:var(--f-mono); font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--linen-line); background:var(--white); color:var(--muted); border-radius:4px; padding:6px 10px; display:inline-flex; align-items:center; gap:8px}
+.chip .node{width:7px; height:7px}
+
+.hero-visual{position:relative; min-width:0}
+.hero-photo{border-radius:8px; overflow:hidden; box-shadow:var(--shadow-lg); aspect-ratio:4/3.4; background:var(--mist); position:relative}
+.hero-photo img{width:100%; height:100%; object-fit:cover; animation:heroin 1.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes heroin{from{transform:scale(1.06)} to{transform:scale(1)}}
+.hero-photo .tag{position:absolute; inset-inline-start:12px; top:12px; background:color-mix(in srgb, var(--white) 92%, transparent); border-radius:4px; padding:6px 10px; font-family:var(--f-mono); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.hero-card{position:absolute; inset-inline-start:-28px; bottom:-28px; background:var(--white); border-radius:8px; box-shadow:var(--shadow-lg); padding:var(--s2) var(--s3) var(--s2) var(--s2); display:flex; gap:var(--s2); align-items:center; animation:cardin .8s cubic-bezier(.2,.7,.2,1) .6s both}
+@keyframes cardin{from{transform:translateY(14px); opacity:.3} to{transform:none; opacity:1}}
+.hero-card svg{width:52px; height:52px; flex:none}
+.hero-card b{display:block; font-size:15px}
+.hero-card span{font-size:13px; color:var(--muted)}
+@media (max-width:599px){ .hero-card{inset-inline-start:12px; bottom:-20px} }
+.m-wall{stroke-dasharray:240; animation:wall 1.6s cubic-bezier(.6,.1,.2,1) .9s both}
+.m-node{transform-origin:66px 66px; animation:arrive .7s cubic-bezier(.3,1.6,.5,1) 2.3s both}
+@keyframes wall{from{stroke-dashoffset:240} to{stroke-dashoffset:0}}
+@keyframes arrive{0%{transform:scale(.2)} 60%{transform:scale(1.3)} 100%{transform:scale(1)}}
+
+/* facts */
+.facts{background:var(--linen); padding-block:var(--s6) 0}
+.facts .grid{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); background:var(--white); border:1px solid var(--linen-line); border-radius:8px; box-shadow:var(--shadow)}
+.fact{padding:var(--s3); border-inline-start:1px solid var(--linen-line); display:grid; gap:4px}
+.fact:first-child{border-inline-start:0}
+.fact .v{font-size:clamp(22px,2.4vw,30px); font-weight:700; font-variant-numeric:tabular-nums; color:var(--purple); direction:ltr; unicode-bidi:isolate}
+html[lang="ar"] .fact .v{text-align:right}
+.fact .k{font-family:var(--f-mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+@media (max-width:719px){ .facts .grid{grid-template-columns:repeat(2, minmax(0,1fr))} .fact:nth-child(3){border-inline-start:0} .fact:nth-child(n+3){border-top:1px solid var(--linen-line)} }
+
+/* IDEA */
+.plan-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:var(--s8); align-items:center}
+@media (max-width:899px){ .plan-grid{grid-template-columns:1fr; gap:var(--s6)} }
+.plan-figure{background:var(--white); border:1px solid var(--linen-line); border-radius:8px; padding:var(--s4); box-shadow:var(--shadow)}
+.plan-figure svg{width:100%; height:auto; display:block; direction:ltr}
+.plan-figure .caption{font-family:var(--f-mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); display:flex; justify-content:space-between; margin-top:var(--s2)}
+.pf-part{transition:opacity .35s}
+.plan-figure[data-focus] .pf-part{opacity:.14}
+.plan-figure[data-focus="suite"] .pf-suite, .plan-figure[data-focus="floor"] .pf-floor, .plan-figure[data-focus="node"] .pf-node{opacity:1}
+.pf-door{opacity:0; transition:opacity .35s}
+.plan-figure[data-focus="door"] .pf-door{opacity:1}
+.legend{display:grid; border-top:1px solid var(--linen-line)}
+.legend button{all:unset; box-sizing:border-box; cursor:pointer; display:grid; grid-template-columns:40px minmax(0,1fr); gap:var(--s2); align-items:start; padding:var(--s3) var(--s1); border-bottom:1px solid var(--linen-line); transition:background-color .2s}
+.legend button:hover,.legend button[aria-pressed="true"]{background:var(--white)}
+.legend button:focus-visible{outline:2px solid var(--purple); outline-offset:-2px}
+.legend .sw{width:32px; height:32px; display:grid; place-items:center}
+.legend h3{font-size:19px}
+.legend p{color:var(--body); font-size:15px; margin-top:4px}
+.legend .tag{font-family:var(--f-mono); font-size:11px; letter-spacing:.12em; color:var(--lavender); display:block; margin-bottom:4px}
+
+/* PRODUCTS */
+.products{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:var(--s2)}
+@media (max-width:1059px){ .products{grid-template-columns:repeat(2, minmax(0,1fr))} }
+@media (max-width:599px){ .products{grid-template-columns:1fr} }
+.product{background:var(--white); border:1px solid var(--linen-line); border-radius:8px; overflow:hidden; display:flex; flex-direction:column; min-width:0; box-shadow:var(--shadow); transition:transform .25s, box-shadow .25s}
+.product:hover{transform:translateY(-3px); box-shadow:var(--shadow-lg)}
+.product .ph{aspect-ratio:16/10; overflow:hidden; background:var(--mist)}
+.product .ph img{width:100%; height:100%; object-fit:cover; transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.product:hover .ph img{transform:scale(1.05)}
+.product .body{padding:var(--s3); display:flex; flex-direction:column; gap:var(--s2); flex:1}
+.product .label{font-family:var(--f-mono); font-size:11px; letter-spacing:.16em; color:var(--lavender); display:flex; justify-content:space-between; align-items:center}
+.product .glyph{width:28px; height:28px}
+.product h3 .sub{display:block; font-family:var(--f-ar); font-weight:500; font-size:15px; color:var(--muted); margin-top:2px; letter-spacing:0}
+html[lang="ar"] .product h3 .sub{font-family:var(--f-lat); font-size:13px}
+.product p{color:var(--body); font-size:15px}
+.product ul{list-style:none; margin:auto 0 0; padding:var(--s2) 0 0; border-top:1px solid var(--linen-line); display:grid; gap:8px; font-size:14px}
+.product li{display:flex; gap:10px; align-items:flex-start}
+.product li::before{content:""; flex:none; width:6px; height:6px; margin-top:.65em; border-radius:1px; background:var(--purple)}
+.product.salon{background:var(--purple); color:var(--white); border-color:var(--purple)}
+.product.salon .label{color:var(--gold)}
+.product.salon p{color:var(--lav-tint)}
+.product.salon ul{border-color:#6B3BB8}
+.product.salon li::before{background:var(--gold); border-radius:50%}
+.product.salon h3 .sub{color:var(--lav-tint)}
+.terms-note{margin-top:var(--s4); display:flex; gap:var(--s2); align-items:flex-start; color:var(--muted); font-size:14px; max-width:820px}
+.terms-note .mono{color:var(--gold-dk); font-size:11px; letter-spacing:.12em; flex:none; padding-top:3px}
+
+/* FLOOR MAP */
+.floor-shell{display:grid; grid-template-columns:minmax(0,1fr) 340px; gap:var(--s3); align-items:start}
+@media (max-width:1059px){ .floor-shell{grid-template-columns:1fr} }
+.map-card{background:var(--white); border:1px solid var(--linen-line); border-radius:8px; box-shadow:var(--shadow-lg); padding:var(--s2); min-width:0; position:relative}
+.map-top{display:flex; justify-content:space-between; align-items:center; gap:var(--s2); flex-wrap:wrap; padding:4px 4px var(--s2)}
+.map-top .mono{font-size:11px; letter-spacing:.12em; color:var(--muted); text-transform:uppercase}
+.filters{display:flex; flex-wrap:wrap; gap:6px}
+.filters button{font:inherit; font-size:13px; border:1.5px solid var(--linen-line); background:var(--white); color:var(--ink); border-radius:999px; padding:6px 12px 6px 10px; cursor:pointer; display:inline-flex; gap:8px; align-items:center; min-height:34px; transition:all .2s}
+.filters button i{width:10px; height:10px; border-radius:3px; display:inline-block}
+.filters button:hover{border-color:var(--lavender)}
+.filters button[aria-pressed="true"]{background:var(--ink); color:var(--white); border-color:var(--ink)}
+.map-scroll{overflow-x:auto; border-radius:6px; background:
+  radial-gradient(circle, #E4DFF0 1px, transparent 1.2px) 0 0/16px 16px, var(--linen)}
+.map-scroll svg{display:block; width:100%; min-width:640px; height:auto; direction:ltr}
+.room{cursor:pointer; outline:none}
+.room rect.r{transition:fill .25s, stroke .25s, filter .25s; stroke-width:2}
+.room text{pointer-events:none; font-family:var(--f-mono); transition:fill .25s}
+.room .code{font-size:24px; font-weight:500; letter-spacing:.04em}
+.room .area{font-size:17px; opacity:.8}
+.room:hover rect.r, .room:focus-visible rect.r{stroke:var(--purple); stroke-width:3}
+.room.sel rect.r{fill:var(--purple)!important; stroke:var(--purple); filter:drop-shadow(0 10px 16px rgba(76,29,149,.35))}
+.room.sel text{fill:var(--white)!important}
+.map-svg.filtering .room:not(.match) rect.r{fill:#F7F6FA!important; stroke:#ECE9F3}
+.map-svg.filtering .room:not(.match) text{fill:#C9C3D8!important}
+.room.in{animation:roomin .6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes roomin{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+.pin-pulse{transform-box:fill-box; transform-origin:center; animation:pin 2.6s ease-out infinite}
+@keyframes pin{0%{transform:scale(1); opacity:.6} 80%,100%{transform:scale(3.4); opacity:0}}
+.map-foot{display:flex; justify-content:space-between; gap:var(--s2); flex-wrap:wrap; padding:var(--s2) 4px 2px; font-size:12px; color:var(--muted)}
+.map-foot .mono{font-size:11px; letter-spacing:.08em}
+
+.room-panel{background:var(--white); border:1px solid var(--linen-line); border-radius:8px; box-shadow:var(--shadow); overflow:hidden; position:sticky; top:calc(env(safe-area-inset-top,0px) + 96px)}
+@media (max-width:1059px){ .room-panel{position:static; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr)} }
+@media (max-width:599px){ .room-panel{grid-template-columns:1fr} }
+.room-panel .ph{aspect-ratio:16/10; background:var(--mist); overflow:hidden}
+.room-panel .ph img{width:100%; height:100%; object-fit:cover}
+@media (max-width:1059px) and (min-width:600px){ .room-panel .ph{aspect-ratio:auto; height:100%} }
+.room-panel .pbody{padding:var(--s3); display:grid; gap:var(--s2); align-content:start}
+.rp-code{font-family:var(--f-mono); font-size:12px; letter-spacing:.12em; color:var(--lavender); display:flex; align-items:center; gap:8px}
+.rp-code i{width:10px; height:10px; border-radius:3px}
+.room-panel h3{font-size:24px}
+.rp-stats{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); border:1px solid var(--linen-line); border-radius:8px}
+.rp-stats div{padding:12px 14px; display:grid; gap:2px}
+.rp-stats div + div{border-inline-start:1px solid var(--linen-line)}
+.rp-stats b{font-size:20px; font-variant-numeric:tabular-nums; direction:ltr; unicode-bidi:isolate}
+html[lang="ar"] .rp-stats b{text-align:right}
+.rp-stats span{font-family:var(--f-mono); font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+.room-panel p{font-size:15px; color:var(--body)}
+.room-panel .rp-note{font-size:12px; color:var(--muted); border-top:1px solid var(--linen-line); padding-top:12px}
+
+/* GALLERY */
+.gallery{display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); gap:var(--s2)}
+.shot{position:relative; margin:0; border-radius:8px; overflow:hidden; background:var(--mist); box-shadow:var(--shadow)}
+.shot img{width:100%; height:100%; object-fit:cover; transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.04)}
+.shot figcaption{position:absolute; inset-inline-start:12px; bottom:12px; background:color-mix(in srgb, var(--white) 92%, transparent); color:var(--ink); border-radius:4px; padding:6px 10px; font-family:var(--f-mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; display:flex; gap:8px; align-items:center; max-width:calc(100% - 24px)}
+.shot figcaption b{color:var(--purple); font-weight:500}
+.g-a{grid-column:span 7; aspect-ratio:16/10}
+.g-b{grid-column:span 5; aspect-ratio:auto}
+.g-c{grid-column:span 4; aspect-ratio:4/3}
+.g-d{grid-column:span 4; aspect-ratio:4/3}
+.g-e{grid-column:span 4; aspect-ratio:4/3}
+@media (max-width:799px){ .g-a{grid-column:span 12} .g-b{grid-column:span 12; aspect-ratio:16/10} .g-c,.g-d{grid-column:span 6} .g-e{grid-column:span 12; aspect-ratio:16/10} }
+.render-note{margin-top:var(--s3); display:flex; gap:var(--s2); align-items:center; flex-wrap:wrap; font-size:14px; color:var(--muted)}
+
+/* FEEL */
+.quote{font-size:clamp(28px,3.6vw,48px); font-weight:700; line-height:1.15; max-width:20ch; letter-spacing:-0.01em; text-wrap:balance; color:var(--ink)}
+html[lang="ar"] .quote{line-height:1.45; letter-spacing:0; font-weight:600}
+.quote em{font-style:normal; color:var(--lavender)}
+.feel{display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:var(--s2)}
+.feel div{background:var(--white); border:1px solid var(--linen-line); border-radius:8px; padding:var(--s3) var(--s2); display:grid; gap:6px; align-content:start}
+.feel h3{font-size:17px}
+.feel p{font-size:14px; color:var(--muted)}
+@media (max-width:899px){ .feel{grid-template-columns:repeat(2, minmax(0,1fr))} }
+@media (max-width:479px){ .feel{grid-template-columns:1fr} }
+
+/* TEAM */
+.team{display:grid; grid-template-columns:minmax(0,1.2fr) repeat(3, minmax(0,1fr)); gap:var(--s2)}
+@media (max-width:1059px){ .team{grid-template-columns:repeat(2, minmax(0,1fr))} }
+@media (max-width:599px){ .team{grid-template-columns:1fr} }
+.person{background:var(--white); border:1px solid var(--linen-line); border-radius:8px; padding:var(--s3); display:grid; gap:var(--s2); align-content:start; box-shadow:var(--shadow); min-width:0}
+.avatar{width:72px; height:72px; border-radius:8px; display:grid; place-items:center; position:relative; overflow:hidden}
+.avatar svg{width:100%; height:100%}
+.avatar .ini{position:absolute; inset:0; display:grid; place-items:center; font-weight:700; font-size:22px; color:var(--white); letter-spacing:.02em}
+.person .role{font-family:var(--f-mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--lavender)}
+.person h3{font-size:20px}
+.person p{font-size:14px; color:var(--body)}
+.person.lead{background:var(--ink); color:var(--white); border-color:var(--ink)}
+.person.lead .role{color:var(--lav-tint)}
+.person.lead p{color:var(--muted-dk)}
+.person .soon{font-family:var(--f-mono); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); display:inline-flex; gap:6px; align-items:center}
+
+/* SERVICES */
+.amen{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:var(--s2)}
+@media (max-width:899px){ .amen{grid-template-columns:repeat(2, minmax(0,1fr))} }
+.amen div{padding:var(--s3); border:1px solid var(--linen-line); border-radius:8px; display:grid; gap:var(--s1); align-content:start; background:var(--white); min-width:0}
+.amen .ic{width:40px; height:40px; border-radius:8px; background:var(--lav-wash); display:grid; place-items:center}
+.amen svg{width:22px; height:22px; stroke:var(--purple); fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.amen h3{font-size:16px}
+.amen p{font-size:14px; color:var(--muted)}
+@media (max-width:479px){ .amen div{padding:var(--s2)} }
+
+/* LOCATION */
+.loc-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:var(--s8); align-items:start}
+@media (max-width:899px){ .loc-grid{grid-template-columns:1fr; gap:var(--s6)} }
+.address{display:grid; gap:var(--s2); margin-top:var(--s4)}
+.address .mono{font-size:12px; letter-spacing:.1em; color:var(--lavender); text-transform:uppercase}
+.times{list-style:none; margin:0; padding:var(--s2) var(--s3); background:var(--white); border:1px solid var(--linen-line); border-radius:8px; box-shadow:var(--shadow)}
+.times li{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px var(--s2); align-items:center; padding:14px 0; border-bottom:1px solid var(--linen-line)}
+.times li:last-child{border-bottom:0}
+.times .bar{grid-column:1/-1; height:4px; background:var(--linen-2); border-radius:2px; overflow:hidden}
+.times .bar i{display:block; height:100%; background:linear-gradient(90deg, var(--lavender), var(--purple)); border-radius:2px; width:var(--w)}
+html[dir="rtl"] .times .bar i{background:linear-gradient(270deg, var(--lavender), var(--purple)); margin-inline-start:0}
+.times li:first-child .bar i{background:var(--gold)}
+.times .t{font-family:var(--f-mono); font-variant-numeric:tabular-nums; color:var(--purple)}
+.loc-foot{font-size:12px; color:var(--muted); margin-top:var(--s2); font-family:var(--f-mono); letter-spacing:.04em}
+
+/* FOUNDING / FORM */
+.eoi-grid{display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:var(--s8); align-items:start}
+@media (max-width:959px){ .eoi-grid{grid-template-columns:1fr; gap:var(--s6)} }
+.journey{list-style:none; margin:var(--s4) 0 0; padding:0; counter-reset:step}
+.journey li{display:grid; grid-template-columns:48px minmax(0,1fr); gap:var(--s2); padding-block:var(--s2); border-top:1px solid var(--linen-line); counter-increment:step}
+.journey li::before{content:"0" counter(step); font-family:var(--f-mono); font-size:13px; color:var(--lavender); padding-top:3px}
+.journey h3{font-size:17px}
+.journey p{font-size:14px; color:var(--muted); margin-top:2px}
+.card-form{background:var(--white); border:1px solid var(--linen-line); border-radius:8px; padding:var(--s4); display:grid; gap:var(--s3); box-shadow:var(--shadow-lg)}
+@media (max-width:479px){ .card-form{padding:var(--s3) var(--s2)} }
+.f-row{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:var(--s2)}
+@media (max-width:599px){ .f-row{grid-template-columns:1fr} }
+.field{display:grid; gap:6px; min-width:0}
+.field label,.field legend{font-family:var(--f-mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--body)}
+html[lang="ar"] .field label, html[lang="ar"] .field legend{font-family:var(--f-ar); font-size:14px; letter-spacing:0; text-transform:none}
+.field input,.field select,.field textarea{font:inherit; font-size:16px; color:var(--ink); background:var(--linen); border:1.5px solid transparent; border-radius:8px; padding:12px 14px; width:100%; min-height:48px}
+.field textarea{min-height:96px; resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none; border-color:var(--purple); background:var(--white)}
+.field input[aria-invalid="true"]{border-color:var(--gold-dk)}
+.err{font-size:13px; color:var(--gold-dk)}
+fieldset.field{border:0; padding:0; margin:0}
+.seg{display:flex; flex-wrap:wrap; gap:var(--s1); position:relative}
+.field .seg input{position:absolute; opacity:0; pointer-events:none; width:1px; height:1px; min-height:0; padding:0; inset-inline-start:0; top:0}
+.seg label{font-family:var(--f-text); font-size:14px; letter-spacing:0; text-transform:none; color:var(--ink); background:var(--linen); border:1.5px solid transparent; border-radius:4px; padding:9px 14px; cursor:pointer; min-height:40px; display:inline-flex; align-items:center}
+.seg input:checked + label{background:var(--purple); color:var(--white)}
+.seg input:focus-visible + label{outline:2px solid var(--purple); outline-offset:2px}
+.consent{display:flex; gap:12px; align-items:flex-start; font-size:13px; color:var(--muted)}
+.consent input{width:20px; height:20px; accent-color:var(--purple); flex:none; margin-top:2px}
+.disclaimer{font-size:12.5px; color:var(--muted); border-top:1px solid var(--linen-line); padding-top:var(--s2)}
+.form-done pre{white-space:pre-wrap; word-break:break-word; background:var(--linen); border-radius:8px; padding:var(--s2); font-family:var(--f-mono); font-size:12.5px; color:var(--ink); margin:0; max-height:280px; overflow:auto}
+.form-done .row{display:flex; gap:var(--s1); flex-wrap:wrap}
+
+/* CONTACT + FOOTER */
+.contact-band{background:var(--purple); color:var(--white); position:relative; overflow:hidden; isolation:isolate}
+.contact-band::before{content:""; position:absolute; inset:0; z-index:-1; background:url("assets/pattern/MQR_Pattern_Purple_2400.svg") center/1000px auto repeat; opacity:.7}
+.contact-band .wrap{display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:var(--s6); align-items:center}
+@media (max-width:899px){ .contact-band .wrap{grid-template-columns:1fr} }
+.contact-band h2{color:var(--white)}
+.contact-band .lede{color:var(--lav-tint)}
+.panel{background:var(--purple); border-radius:8px; padding:var(--s4); display:grid; gap:var(--s1); border:1px solid #6B3BB8}
+.c-line{display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:var(--s2); padding-block:12px; border-bottom:1px solid #6B3BB8}
+.c-line:last-child{border-bottom:0}
+.c-line .k{font-family:var(--f-mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--lav-tint)}
+.c-line .v{font-size:17px; font-weight:600; user-select:all; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate}
+html[dir="rtl"] .c-line .v{text-align:right}
+.copy{font:inherit; font-family:var(--f-mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; background:transparent; color:var(--white); border:1px solid #8A5BD0; border-radius:4px; padding:8px 10px; cursor:pointer; min-height:36px}
+.copy:hover{border-color:var(--gold)}
+footer.site{background:var(--ink); color:var(--muted-dk); padding-block:var(--s8) var(--s6); font-size:14px}
+.foot-grid{display:grid; grid-template-columns:minmax(0,1.4fr) repeat(3, minmax(0,1fr)); gap:var(--s4)}
+@media (max-width:899px){ .foot-grid{grid-template-columns:repeat(2, minmax(0,1fr))} .foot-grid > :first-child{grid-column:1/-1} }
+.foot-grid h4{font-family:var(--f-mono); font-weight:500; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--white); margin:0 0 var(--s2)}
+.foot-grid ul{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.foot-grid a{text-decoration:none}
+.foot-grid a:hover{color:var(--white)}
+.foot-logo{height:64px; width:auto; margin-inline-start:-12px}
+.legal{margin-top:var(--s8); padding-top:var(--s3); border-top:1px solid var(--ink-line); display:flex; flex-wrap:wrap; gap:var(--s2); justify-content:space-between; font-family:var(--f-mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase}
+.legal .gold{color:var(--gold)}
+
+.toast{position:fixed; bottom:calc(24px + env(safe-area-inset-bottom,0px)); left:50%; transform:translateX(-50%) translateY(20px); background:var(--ink); color:var(--white); border-radius:8px; padding:10px 16px; font-size:14px; opacity:0; pointer-events:none; transition:opacity .25s, transform .25s; z-index:70; display:flex; gap:10px; align-items:center}
+.toast.show{opacity:1; transform:translateX(-50%) translateY(0)}
+
+
+/* TENANTS marquee */
+.tenants{background:var(--white); padding-block:var(--s8); border-block:1px solid var(--linen-line); overflow:hidden}
+.tenants .head{display:flex; justify-content:space-between; align-items:flex-end; gap:var(--s3); flex-wrap:wrap; margin-bottom:var(--s4)}
+.tenants h2{font-size:clamp(26px,3vw,38px)}
+.tenants .head p{color:var(--muted); max-width:44ch; font-size:15px}
+.marquee{position:relative; direction:ltr; display:grid; gap:var(--s2);
+  -webkit-mask-image:linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+          mask-image:linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)}
+.mq-row{overflow:hidden}
+.mq-track{display:flex; gap:var(--s2); width:max-content; animation:mq 38s linear infinite}
+.mq-row.rev .mq-track{animation-direction:reverse; animation-duration:46s}
+.marquee:hover .mq-track{animation-play-state:paused}
+@keyframes mq{from{transform:translateX(0)} to{transform:translateX(-50%)}}
+.logo-tile{flex:none; width:232px; height:112px; display:grid; place-items:center; background:var(--linen); border:1px solid var(--linen-line); border-radius:8px; padding:20px 28px; transition:background-color .3s, border-color .3s, box-shadow .3s, transform .3s}
+.logo-tile img{max-width:100%; max-height:64px; width:auto; height:auto; filter:grayscale(1) contrast(.9); opacity:.62; transition:filter .35s, opacity .35s}
+.logo-tile:hover{background:var(--white); border-color:var(--lav-tint); box-shadow:var(--shadow-lg); transform:translateY(-3px)}
+.logo-tile:hover img{filter:none; opacity:1}
+.logo-tile .wordmark{display:grid; justify-items:center; gap:2px; color:#9C97A8; line-height:1}
+.logo-tile .wordmark b{font-size:28px; letter-spacing:.06em}
+.logo-tile .wordmark span{font-family:var(--f-ar); font-size:18px}
+.logo-tile:hover .wordmark{color:var(--ink)}
+.tenant-note{margin-top:var(--s3); font-size:12px; color:var(--muted); font-family:var(--f-mono); letter-spacing:.04em}
+html[lang="ar"] .tenant-note{font-family:var(--f-ar); letter-spacing:0}
+@media (prefers-reduced-motion:reduce){ .mq-track{width:auto; flex-wrap:wrap; justify-content:center} .mq-track .dup{display:none} .marquee{-webkit-mask-image:none; mask-image:none} .mq-row.rev{display:none} }
+@media (max-width:599px){ .logo-tile{width:180px; height:92px; padding:16px 20px} .logo-tile img{max-height:52px} }
+
+
+/* JOURNAL (blog) */
+.j-teaser .grid{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:var(--s3)}
+@media (max-width:959px){ .j-teaser .grid{grid-template-columns:1fr 1fr} }
+@media (max-width:599px){ .j-teaser .grid{grid-template-columns:1fr} }
+.j-head{display:flex; justify-content:space-between; align-items:flex-end; gap:var(--s3); flex-wrap:wrap; margin-bottom:var(--s4)}
+.post-card{all:unset; box-sizing:border-box; cursor:pointer; display:flex; flex-direction:column; background:var(--white); border:1px solid var(--linen-line); border-radius:8px; overflow:hidden; box-shadow:var(--shadow); transition:transform .25s, box-shadow .25s; min-width:0}
+.post-card:hover{transform:translateY(-3px); box-shadow:var(--shadow-lg)}
+.post-card:focus-visible{outline:2px solid var(--purple); outline-offset:3px}
+.post-card .ph{aspect-ratio:16/10; overflow:hidden; background:var(--mist)}
+.post-card .ph img{width:100%; height:100%; object-fit:cover; transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.post-card:hover .ph img{transform:scale(1.05)}
+.post-card .pb{padding:var(--s3); display:grid; gap:10px; align-content:start; flex:1}
+.post-meta{display:flex; gap:10px; align-items:center; flex-wrap:wrap; font-family:var(--f-mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.post-meta .cat{color:var(--purple); background:var(--lav-wash); border-radius:4px; padding:4px 8px}
+.post-meta .draft{color:var(--gold-dk); border:1px solid #EADFB6; border-radius:4px; padding:3px 7px}
+html[lang="ar"] .post-meta{font-family:var(--f-ar); letter-spacing:0; text-transform:none; font-size:13px}
+.post-card h3{font-size:21px; color:var(--ink)}
+.post-card p{font-size:15px; color:var(--body)}
+.j-feature .more, .post-card .more{margin-top:auto; font-weight:600; font-size:14px; color:var(--purple); display:inline-flex; gap:6px; align-items:center}
+html[dir="rtl"] .j-feature .more svg, html[dir="rtl"] .post-card .more svg{transform:scaleX(-1)}
+
+#journal{background:var(--linen); min-height:70vh}
+.j-hero{background:var(--white); border-bottom:1px solid var(--linen-line); padding-block:var(--s8) var(--s6); position:relative; overflow:hidden; isolation:isolate}
+.j-hero::before{content:""; position:absolute; inset:0; z-index:-1; background:url("assets/pattern/MQR_Pattern_Linen_2400.svg") center/1000px auto repeat; opacity:.55;
+  -webkit-mask-image:linear-gradient(90deg, transparent 35%, #000); mask-image:linear-gradient(90deg, transparent 35%, #000)}
+html[dir="rtl"] .j-hero::before{-webkit-mask-image:linear-gradient(270deg, transparent 35%, #000); mask-image:linear-gradient(270deg, transparent 35%, #000)}
+.j-hero h1{font-size:clamp(40px,5.4vw,68px); color:var(--ink)}
+.j-hero .lede{margin-top:var(--s2)}
+.j-tools{display:flex; flex-wrap:wrap; gap:8px; margin-top:var(--s4)}
+.j-tools button{font:inherit; font-size:14px; border:1.5px solid var(--linen-line); background:var(--white); color:var(--ink); border-radius:999px; padding:8px 14px; cursor:pointer; min-height:38px}
+.j-tools button[aria-pressed="true"]{background:var(--ink); color:var(--white); border-color:var(--ink)}
+.j-body{padding-block:var(--s6) var(--s12)}
+.j-feature{text-decoration:none; color:inherit; display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); background:var(--white); border:1px solid var(--linen-line); border-radius:8px; overflow:hidden; box-shadow:var(--shadow-lg); margin-bottom:var(--s4); cursor:pointer}
+.j-feature:focus-visible{outline:2px solid var(--purple); outline-offset:3px}
+.j-feature .ph{min-height:320px; background:var(--mist)}
+.j-feature .ph img{width:100%; height:100%; object-fit:cover}
+.j-feature .pb{padding:var(--s6) var(--s4); display:grid; gap:var(--s2); align-content:center}
+.j-feature h2{font-size:clamp(26px,3vw,38px); color:var(--ink)}
+.j-feature p{color:var(--body)}
+@media (max-width:799px){ .j-feature{grid-template-columns:1fr} .j-feature .ph{min-height:0; aspect-ratio:16/10} .j-feature .pb{padding:var(--s3)} }
+.j-grid{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:var(--s3)}
+@media (max-width:959px){ .j-grid{grid-template-columns:1fr 1fr} }
+@media (max-width:599px){ .j-grid{grid-template-columns:1fr} }
+.j-empty{color:var(--muted); padding:var(--s4) 0}
+
+.article{background:var(--white)}
+.a-cover{max-width:1200px; margin-inline:auto; padding-inline:max(16px, env(safe-area-inset-left,0px)) max(16px, env(safe-area-inset-right,0px))}
+.a-cover .img{aspect-ratio:21/9; border-radius:8px; overflow:hidden; background:var(--mist); box-shadow:var(--shadow-lg)}
+.a-cover .img img{width:100%; height:100%; object-fit:cover}
+.a-cover .cap{font-family:var(--f-mono); font-size:11px; letter-spacing:.08em; color:var(--muted); margin-top:8px; text-transform:uppercase}
+html[lang="ar"] .a-cover .cap{font-family:var(--f-ar); letter-spacing:0; text-transform:none; font-size:13px}
+.a-head{max-width:760px; margin-inline:auto; padding-block:var(--s6) var(--s4); display:grid; gap:var(--s2)}
+.a-head h1{font-size:clamp(34px,4.6vw,56px); color:var(--ink)}
+.a-head .lede{max-width:none}
+.back{all:unset; cursor:pointer; display:inline-flex; gap:8px; align-items:center; font-weight:600; font-size:14px; color:var(--purple); padding:8px 0}
+.back:focus-visible{outline:2px solid var(--purple); outline-offset:3px; border-radius:4px}
+html[dir="rtl"] .back svg{transform:scaleX(-1)}
+.prose{max-width:680px; margin-inline:auto; padding-bottom:var(--s8); font-size:18px; line-height:1.75; color:var(--body)}
+html[lang="ar"] .prose{font-size:19px; line-height:1.95}
+.prose p{margin:0 0 1.15em}
+.prose h2{font-size:26px; color:var(--ink); margin:1.6em 0 .6em}
+.prose blockquote{margin:1.6em 0; padding:0 0 0 var(--s3); border-inline-start:3px solid var(--gold); font-size:22px; font-weight:600; color:var(--ink); line-height:1.45}
+html[dir="rtl"] .prose blockquote{padding:0 var(--s3) 0 0}
+.prose ul{padding-inline-start:1.2em; margin:0 0 1.15em}
+.prose li{margin-bottom:.4em}
+.a-foot{max-width:760px; margin-inline:auto; border-top:1px solid var(--linen-line); padding-block:var(--s4) var(--s8); display:grid; gap:var(--s4)}
+.a-cta{background:var(--lav-wash); border-radius:8px; padding:var(--s4); display:flex; gap:var(--s3); align-items:center; justify-content:space-between; flex-wrap:wrap}
+.a-cta h3{color:var(--ink)}
+.a-next{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:var(--s3)}
+@media (max-width:599px){ .a-next{grid-template-columns:1fr} }
+.share-row{display:flex; gap:var(--s1); align-items:center; flex-wrap:wrap; font-size:13px; color:var(--muted)}
+
+/* RTL: the symbol mirrors in Arabic contexts (Brand Manual v1.0, Arabic-first lockup). The floor plan never mirrors: it is geography. */
+html[dir="rtl"] .mirror-rtl{transform:scaleX(-1)}
+.breadcrumb{display:flex; gap:8px; flex-wrap:wrap; font-size:13px; color:var(--muted); list-style:none; margin:0; padding:0}
+.breadcrumb a{color:var(--purple); text-decoration:none}
+.breadcrumb li+li::before{content:"/"; margin-inline-end:8px; color:var(--linen-line)}
+a.lang{display:inline-flex; align-items:center; text-decoration:none}
+
+/* Arabic never takes the mono face or letter-spacing: it would break letter joining */
+html[lang="ar"] .kicker, html[lang="ar"] .chip, html[lang="ar"] .fact .k, html[lang="ar"] .c-line .k,
+html[lang="ar"] .loc-foot, html[lang="ar"] .plan-figure .caption, html[lang="ar"] .legal,
+html[lang="ar"] .draftbar .wrap, html[lang="ar"] .foot-grid h4, html[lang="ar"] .shot figcaption,
+html[lang="ar"] .terms-note .mono, html[lang="ar"] .copy, html[lang="ar"] .map-top .mono, html[lang="ar"] .map-foot .mono,
+html[lang="ar"] .rp-stats span, html[lang="ar"] .person .role, html[lang="ar"] .person .soon, html[lang="ar"] .hero-photo .tag,
+html[lang="ar"] .rp-code{font-family:var(--f-ar); letter-spacing:0; text-transform:none; font-size:13.5px}
+html[lang="ar"] .kicker{font-size:15px}
+</style>
+
+<!-- ===== CONFIG (edit before go-live) ===== -->
+<script>
+window.MQR = {
+  showDraftBar: true,                 // set false once trademark clearance + Cenomi rider are closed
+  formEndpoint: "",                   // JSON POST endpoint (Formspree / HubSpot / own API). Empty = copy-to-send fallback
+  email: "admin@mqr.one",             // all inquiries and contacts (owner instruction, 28 Nov 2026)
+  phone: "+966 50 551 4184"           // per MQR Catalogue 2 (Jul 2026)
+};
+</script>
+
+<div class="draftbar on-dark" id="draftbar">
+  <div class="wrap">
+    <span><span lang="en">Preview · Draft for discussion</span><span lang="ar">معاينة · مسودة للنقاش</span></span>
+    <span><span lang="en">Not for public release</span><span lang="ar">ليست للنشر العام</span></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="@home" aria-label="MQR · مقر — home">
+      <img src="assets/logo/MQR_horizontal_colour.svg" alt="MQR · مقر" lang="en" width="133" height="58">
+      <img src="assets/logo/MQR_arabic-first_colour.svg" alt="مقر · MQR" lang="ar" width="86" height="58">
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="#plan"><span lang="en">The idea</span><span lang="ar">الفكرة</span></a>
+      <a href="#spaces"><span lang="en">Spaces</span><span lang="ar">المساحات</span></a>
+      <a href="#floor"><span lang="en">Floor map</span><span lang="ar">مخطط الطابق</span></a>
+      <a href="#tenants"><span lang="en">Tenants</span><span lang="ar">المستأجرون</span></a>
+      <a href="#team"><span lang="en">Team</span><span lang="ar">الفريق</span></a>
+      <a href="@journal"><span lang="en">Journal</span><span lang="ar">المجلة</span></a>
+      <a href="#location"><span lang="en">Location</span><span lang="ar">الموقع</span></a>
+    </nav>
+    <div class="hdr-actions">
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language"><span lang="en">عربي</span><span lang="ar">English</span></button>
+      <a class="btn btn-primary" href="#contact"><span lang="en">Request a visit</span><span lang="ar">اطلب زيارة</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker"><span class="node" aria-hidden="true"></span><span lang="en">The Headquarters · U Walk · Riyadh</span><span lang="ar">المقر · يو ووك · الرياض</span></p>
+      <h1>
+        <span lang="en">Headquarters,<br>by <span class="name">invitation.</span></span>
+        <span lang="ar">مقرك،<br><span class="name">بدعوة خاصة.</span></span>
+      </h1>
+      <p class="lede">
+        <span lang="en">MQR is the headquarters for people who could work anywhere, and choose to work here. A curated, invitation-only, 24/7 workspace at U Walk Riyadh. Anchor-tenant suites and a creative open floor under one roof.</span>
+        <span lang="ar">مقر هو المقر لمن يستطيع العمل في أي مكان، ويختار أن يعمل هنا. مساحة عمل منتقاة بالدعوة، متاحة على مدار الساعة في يو ووك الرياض. أجنحة للشركات الرئيسية ومساحة إبداعية مفتوحة تحت سقف واحد.</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#founding">
+          <span lang="en">Join the Founding 100</span><span lang="ar">انضم إلى المؤسسين المئة</span>
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#floor"><span lang="en">Walk the floor</span><span lang="ar">تجوّل في الطابق</span></a>
+      </div>
+      <div class="status">
+        <span class="chip"><span class="node" aria-hidden="true"></span><span lang="en">Founding 100 · forming now</span><span lang="ar">المؤسسون المئة · قيد التشكيل</span></span>
+        <span class="chip"><span lang="en">Fit-out in progress</span><span lang="ar">أعمال التجهيز جارية</span></span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-photo">
+        <img src="assets/photos/reception-web.jpg" alt="Rendering of the MQR reception: a curved lilac desk under double-height glazing" width="2000" height="1428">
+        <span class="tag"><span lang="en">Reception · illustrative render</span><span lang="ar">الاستقبال · تصور تصميمي</span></span>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <svg class="mirror-rtl" viewBox="0 0 96 96"><rect x="6" y="6" width="44" height="44" rx="8" fill="#4C1D95"/><path class="m-wall" d="M50 38 H90 V90 H74 M58 90 H38 V50" fill="none" stroke="#14101F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle class="m-node" cx="66" cy="66" r="7" fill="#E3C75A"/></svg>
+        <div><b><span lang="en">Your desk is ready.</span><span lang="ar">مقرك جاهز.</span></b><span><span lang="en">Concierge-led arrival</span><span lang="ar">استقبال شخصي عند الوصول</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div class="grid">
+      <div class="fact"><span class="v">24/7</span><span class="k"><span lang="en">Member access</span><span lang="ar">دخول الأعضاء</span></span></div>
+      <div class="fact"><span class="v">1,683 m²</span><span class="k"><span lang="en">First floor · U Walk</span><span lang="ar">الطابق الأول · يو ووك</span></span></div>
+      <div class="fact"><span class="v">4.70 m</span><span class="k"><span lang="en">Central hall ceiling</span><span lang="ar">ارتفاع سقف القاعة المركزية</span></span></div>
+      <div class="fact"><span class="v">100</span><span class="k"><span lang="en">Founding places</span><span lang="ar">مقعد تأسيسي</span></span></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- TENANTS -->
+<section class="tenants" id="tenants" aria-labelledby="tenantsTitle">
+  <div class="wrap">
+    <div class="head">
+      <div style="display:grid; gap:var(--s1)">
+        <p class="kicker"><span class="node" aria-hidden="true"></span><span lang="en">Founding tenants</span><span lang="ar">المستأجرون المؤسسون</span></p>
+        <h2 id="tenantsTitle"><span lang="en">In good company.</span><span lang="ar">في صحبة طيبة.</span></h2>
+      </div>
+      <p><span lang="en">The first firms to call MQR their headquarters.</span><span lang="ar">أولى الشركات التي اختارت مقر مقرًا لها.</span></p>
+    </div>
+  </div>
+  <div class="marquee" id="marquee" aria-label="Tenant logos">
+    <div class="mq-row"><div class="mq-track" data-row="0"></div></div>
+  </div>
+</section>
+
+<!-- IDEA -->
+<section class="bg-linen" id="plan">
+  <div class="wrap plan-grid">
+    <div class="plan-figure" id="planFig">
+      <svg class="mirror-rtl" viewBox="0 0 96 96" role="img" aria-labelledby="planTitle">
+        <title id="planTitle">The MQR symbol: two rooms and one door</title>
+        <rect class="pf-part pf-suite" x="6" y="6" width="44" height="44" rx="8" fill="#4C1D95"/>
+        <path class="pf-part pf-floor" d="M50 38 H90 V90 H74 M58 90 H38 V50" fill="none" stroke="#14101F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <g class="pf-door"><path d="M58 90 H74" stroke="#B8962E" stroke-width="1.2" stroke-dasharray="2 2"/><path d="M62 82 L66 86 L70 82" fill="none" stroke="#B8962E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <circle class="pf-part pf-node" cx="66" cy="66" r="7" fill="#E3C75A"/>
+      </svg>
+      <div class="caption"><span>MQR_01</span><span lang="en">Plan · not to scale</span><span lang="ar">مخطط · ليس بمقياس رسم</span></div>
+    </div>
+    <div>
+      <div class="sec-head">
+        <p class="kicker"><span lang="en">Two rooms, one door</span><span lang="ar">غرفتان، وباب واحد</span></p>
+        <h2><span lang="en">Our mark is our floor plan.</span><span lang="ar">شعارنا هو مخطط مقرنا.</span></h2>
+        <p class="lede"><span lang="en">A headquarters is where a firm keeps its people, its decisions and its name on the door. MQR gives independent professionals, scale-ups and anchor firms that same address, without the overhead of building one.</span><span lang="ar">المقر هو حيث تحتفظ الشركة بفريقها وقراراتها واسمها على الباب. يمنح مقر المهنيين المستقلين والشركات الناشئة المتنامية والشركات الرئيسية العنوان ذاته، دون أعباء بنائه.</span></p>
+      </div>
+      <div class="legend" role="group" aria-label="Parts of the plan">
+        <button type="button" data-part="suite" aria-pressed="false">
+          <span class="sw"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="2" width="24" height="24" rx="5" fill="#4C1D95"/></svg></span>
+          <span><span class="tag">SUITE</span><h3><span lang="en">The anchor suite</span><span lang="ar">جناح الشركة الرئيسية</span></h3><p><span lang="en">Private, lockable offices for firms that need their own door.</span><span lang="ar">مكاتب خاصة مغلقة للشركات التي تحتاج بابها الخاص.</span></p></span>
+        </button>
+        <button type="button" data-part="floor" aria-pressed="false">
+          <span class="sw"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M4 8 H24 V24 H16" fill="none" stroke="#14101F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span><span class="tag">OPEN FLOOR</span><h3><span lang="en">The creative community</span><span lang="ar">المجتمع الإبداعي</span></h3><p><span lang="en">An open floor of pods and desks for members who work best in company.</span><span lang="ar">مساحة مفتوحة من الأركان والمكاتب لمن يعمل بأفضل حالاته بين الآخرين.</span></p></span>
+        </button>
+        <button type="button" data-part="door" aria-pressed="false">
+          <span class="sw"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 20 H9 M19 20 H25" stroke="#14101F" stroke-width="4" stroke-linecap="round"/><path d="M11 20 H17" stroke="#B8962E" stroke-width="1.5" stroke-dasharray="2 2"/></svg></span>
+          <span><span class="tag">DOOR</span><h3><span lang="en">One entrance</span><span lang="ar">مدخل واحد</span></h3><p><span lang="en">Invitation-only. Concierge-led entry, no walk-ins, no day passes.</span><span lang="ar">بالدعوة فقط. دخول عبر الاستقبال، دون زيارات عابرة أو تذاكر يومية.</span></p></span>
+        </button>
+        <button type="button" data-part="node" aria-pressed="false">
+          <span class="sw"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="7" fill="#E3C75A"/></svg></span>
+          <span><span class="tag">NODE</span><h3><span lang="en">The member who has arrived</span><span lang="ar">العضو الذي وصل</span></h3><p><span lang="en">The only gold in the mark. Everything here is arranged around you.</span><span lang="ar">اللون الذهبي الوحيد في الشعار. كل ما هنا مُرتّب من حولك.</span></p></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPACES -->
+<section class="bg-white" id="spaces">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="node" aria-hidden="true"></span><span lang="en">Spaces &amp; membership</span><span lang="ar">المساحات والعضوية</span></p>
+      <h2><span lang="en">Named, not tiered.</span><span lang="ar">بأسمائها، لا بفئاتها.</span></h2>
+      <p class="lede"><span lang="en">Four ways to make MQR your headquarters. Choose the room that fits the work; move between them as the team changes.</span><span lang="ar">أربع طرق لتجعل من مقر مقرك. اختر المساحة التي تناسب عملك، وانتقل بينها مع تغيّر فريقك.</span></p>
+    </div>
+    <div class="products">
+      <article class="product">
+        <div class="ph"><img src="assets/photos/private-suite-window-web.jpg" alt="Rendering of a private suite" width="2000" height="1428"></div>
+        <div class="body">
+          <div class="label"><span>SUITE</span><svg class="glyph mirror-rtl" viewBox="0 0 96 96" aria-hidden="true"><rect x="6" y="6" width="44" height="44" rx="8" fill="#4C1D95"/><path d="M50 38 H90 V90 H74 M58 90 H38 V50" fill="none" stroke="#DCD6E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3><span lang="en">MQR Suite</span><span lang="ar">جناح مقر</span><span class="sub" lang="en">جناح مقر</span><span class="sub" lang="ar">MQR Suite</span></h3>
+          <p><span lang="en">Private, lockable office for anchor firms.</span><span lang="ar">مكتب خاص مغلق للشركات الرئيسية.</span></p>
+          <ul>
+            <li><span lang="en">Furnished, ready on arrival</span><span lang="ar">مؤثث وجاهز عند الوصول</span></li>
+            <li><span lang="en">Concierge reception and mail handling</span><span lang="ar">استقبال وخدمة بريد</span></li>
+            <li><span lang="en">Meeting-room credits included</span><span lang="ar">رصيد لقاعات الاجتماعات</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="product">
+        <div class="ph"><img src="assets/photos/focus-room-web.jpg" alt="Rendering of a focus pod" width="823" height="1169" style="object-position:center 35%"></div>
+        <div class="body">
+          <div class="label"><span>POD</span><svg class="glyph mirror-rtl" viewBox="0 0 96 96" aria-hidden="true"><rect x="6" y="6" width="44" height="44" rx="8" fill="none" stroke="#DCD6E8" stroke-width="6"/><path d="M50 38 H90 V90 H74 M58 90 H38 V50" fill="none" stroke="#14101F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3><span lang="en">MQR Pod</span><span lang="ar">ركن مقر</span><span class="sub" lang="en">ركن مقر</span><span class="sub" lang="ar">MQR Pod</span></h3>
+          <p><span lang="en">Dedicated deep-work pod with meeting-room access.</span><span lang="ar">ركن مخصص للعمل المركّز مع إمكانية استخدام قاعات الاجتماعات.</span></p>
+          <ul>
+            <li><span lang="en">Your own place in the quiet zone</span><span lang="ar">مكانك الخاص في المنطقة الهادئة</span></li>
+            <li><span lang="en">Storage and lounge access</span><span lang="ar">خزائن ودخول إلى الصالة</span></li>
+            <li><span lang="en">Member rates on meeting rooms</span><span lang="ar">أسعار الأعضاء لقاعات الاجتماعات</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="product">
+        <div class="ph"><img src="assets/photos/lounge-nook-web.jpg" alt="Rendering of a lounge nook" width="830" height="1169" style="object-position:center 55%"></div>
+        <div class="body">
+          <div class="label"><span>REMOTE</span><svg class="glyph mirror-rtl" viewBox="0 0 96 96" aria-hidden="true"><rect x="6" y="6" width="44" height="44" rx="8" fill="none" stroke="#DCD6E8" stroke-width="6"/><path d="M50 38 H90 V90 H74 M58 90 H38 V50" fill="none" stroke="#DCD6E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 90 H74" stroke="#6A5BB8" stroke-width="8" stroke-linecap="round"/></svg></div>
+          <h3><span lang="en">MQR Remote</span><span lang="ar">مقر عن بُعد</span><span class="sub" lang="en">مقر عن بُعد</span><span class="sub" lang="ar">MQR Remote</span></h3>
+          <p><span lang="en">Address, mailbox and set access days.</span><span lang="ar">عنوان وصندوق بريد وأيام دخول محددة.</span></p>
+          <ul>
+            <li><span lang="en">A business address at U Walk</span><span lang="ar">عنوان أعمال في يو ووك</span></li>
+            <li><span lang="en">Secure mail and courier handling</span><span lang="ar">استلام آمن للبريد والشحنات</span></li>
+            <li><span lang="en">Optional meeting-room bundles</span><span lang="ar">باقات اختيارية لقاعات الاجتماعات</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="product salon">
+        <div class="ph"><img src="assets/photos/pods-lounge-web.jpg" alt="Rendering of the central lounge" width="2000" height="1428"></div>
+        <div class="body">
+          <div class="label"><span>SALON</span><svg class="glyph mirror-rtl" viewBox="0 0 96 96" aria-hidden="true"><rect x="6" y="6" width="44" height="44" rx="8" fill="none" stroke="#8A5BD0" stroke-width="6"/><path d="M50 38 H90 V90 H74 M58 90 H38 V50" fill="none" stroke="#8A5BD0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="66" cy="66" r="10" fill="#E3C75A"/></svg></div>
+          <h3><span lang="en">MQR Salon</span><span lang="ar">صالون مقر</span><span class="sub" lang="en">صالون مقر</span><span class="sub" lang="ar">MQR Salon</span></h3>
+          <p><span lang="en">Evening talks, dinners and member events.</span><span lang="ar">أمسيات حوارية وعشاء وفعاليات للأعضاء.</span></p>
+          <ul>
+            <li><span lang="en">Preview Salons for the Founding 100</span><span lang="ar">صالونات تعريفية للمؤسسين المئة</span></li>
+            <li><span lang="en">Host a workshop or investor evening</span><span lang="ar">استضف ورشة عمل أو أمسية للمستثمرين</span></li>
+            <li><span lang="en">Catering coordinated by concierge</span><span lang="ar">تنسيق الضيافة عبر الاستقبال</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+    <p class="terms-note"><span class="mono">TERMS</span>
+      <span lang="en">Terms are tailored to each member and confirmed at offer. Founding members receive founding pricing, held for 24 months from the offer date.</span>
+      <span lang="ar">تُحدَّد الشروط لكل عضو وتُؤكَّد عند تقديم العرض. يحصل الأعضاء المؤسسون على أسعار تأسيسية ثابتة لمدة 24 شهرًا من تاريخ العرض.</span>
+    </p>
+  </div>
+</section>
+
+<!-- FLOOR MAP -->
+<section class="bg-wash" id="floor">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="node" aria-hidden="true"></span><span lang="en">Floor map · first floor</span><span lang="ar">مخطط الطابق · الطابق الأول</span></p>
+      <h2><span lang="en">Walk the floor.</span><span lang="ar">تجوّل في الطابق.</span></h2>
+      <p class="lede"><span lang="en">1,683 m² on the first floor of U Walk. Suites line the glass on both sides; the open floor and Salon sit in the 4.70 m central hall. Tap any room.</span><span lang="ar">1,683 م² في الطابق الأول من يو ووك. تصطف الأجنحة على الواجهات الزجاجية من الجانبين، وتتوسط المساحة المفتوحة والصالون القاعة المركزية بارتفاع 4.70 م. اضغط على أي غرفة.</span></p>
+    </div>
+
+    <div class="floor-shell">
+      <div class="map-card">
+        <div class="map-top">
+          <div class="filters" id="filters" role="group" aria-label="Filter by zone"></div>
+          <span class="mono"><span lang="en">MQR_FL01 · as-built</span><span lang="ar">MQR_FL01 · حسب التنفيذ</span></span>
+        </div>
+        <div class="map-scroll">
+          <svg class="map-svg" id="mapSvg" viewBox="-20 -20 1580 1290" role="group" aria-label="Interactive first-floor plan of MQR"></svg>
+        </div>
+        <div class="map-foot">
+          <span><span lang="en">Plan simplified from the as-built drawing. Zone use is indicative and may change with final fit-out.</span><span lang="ar">مخطط مبسّط من رسومات التنفيذ. استخدامات المناطق تقديرية وقد تتغير مع التجهيز النهائي.</span></span>
+          <span class="mono">N.T.S.</span>
+        </div>
+      </div>
+
+      <aside class="room-panel" id="roomPanel" aria-live="polite">
+        <div class="ph"><img id="rpImg" src="assets/photos/open-plan-desks-web.jpg" alt="" width="2000" height="1428"></div>
+        <div class="pbody">
+          <span class="rp-code"><i id="rpSw"></i><span id="rpCode">MQR·HALL</span></span>
+          <h3 id="rpTitle">Open floor &amp; Salon</h3>
+          <div class="rp-stats">
+            <div><b id="rpArea">≈243 m²</b><span id="rpAreaK">Area</span></div>
+            <div><b id="rpCeil">4.70 m</b><span id="rpCeilK">Ceiling</span></div>
+          </div>
+          <p id="rpDesc"></p>
+          <p class="rp-note" id="rpNote"></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- DESIGN -->
+<section class="bg-linen" id="design">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span lang="en">Design intent</span><span lang="ar">التصور التصميمي</span></p>
+      <h2><span lang="en">A boutique hotel that performs like a headquarters.</span><span lang="ar">فندق بوتيكي بأداء مقر رئيسي.</span></h2>
+      <p class="lede"><span lang="en">Calm by design. Natural textures, planted walls, acoustic privacy and light that follows the day: bright mornings, warm evenings.</span><span lang="ar">هدوء مصمَّم بعناية. خامات طبيعية وجدران خضراء وخصوصية صوتية وإضاءة تتبع اليوم: صباح مشرق، ومساء دافئ.</span></p>
+    </div>
+    <div class="gallery">
+      <figure class="shot g-a"><img src="assets/photos/open-plan-studio-web.jpg" alt="Rendering of a team studio with lilac bench desks" width="2000" height="1428"><figcaption><b>R·01</b><span lang="en">Team studio</span><span lang="ar">استوديو الفريق</span></figcaption></figure>
+      <figure class="shot g-b"><img src="assets/photos/private-suite-greenwall-web.jpg" alt="Rendering of a perimeter suite with a planted green wall" width="2000" height="1428"><figcaption><b>R·02</b><span lang="en">Perimeter suite</span><span lang="ar">جناح طرفي</span></figcaption></figure>
+      <figure class="shot g-c"><img src="assets/photos/meeting-room-web.jpg" alt="Rendering of a meeting room for eight" width="1654" height="1169"><figcaption><b>R·03</b><span lang="en">Meeting room</span><span lang="ar">قاعة الاجتماعات</span></figcaption></figure>
+      <figure class="shot g-d"><img src="assets/photos/boardroom-web.jpg" alt="Rendering of the boardroom with backlit shelving" width="1654" height="1169"><figcaption><b>R·04</b><span lang="en">Boardroom</span><span lang="ar">قاعة المجلس</span></figcaption></figure>
+      <figure class="shot g-e"><img src="assets/photos/open-plan-desks-web.jpg" alt="Rendering of the open floor with a hanging-vine wall" width="2000" height="1428"><figcaption><b>R·05</b><span lang="en">Open floor</span><span lang="ar">المساحة المفتوحة</span></figcaption></figure>
+    </div>
+    <div class="render-note">
+      <span class="chip"><span class="node" aria-hidden="true"></span><span lang="en">Illustrative renders · not photographs</span><span lang="ar">تصورات تصميمية · ليست صورًا فوتوغرافية</span></span>
+      <span><span lang="en">Fit-out is in progress. Finishes and layouts may change; photography follows completion.</span><span lang="ar">أعمال التجهيز جارية. قد تتغير التشطيبات والمخططات؛ وستُنشر الصور بعد الاكتمال.</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- FEEL -->
+<section class="bg-white">
+  <div class="wrap" style="display:grid; gap:var(--s6)">
+    <p class="quote"><span lang="en">The headquarters for <em>independent minds.</em></span><span lang="ar">المقر <em>للعقول المستقلة.</em></span></p>
+    <div class="feel">
+      <div><h3><span lang="en">Modern</span><span lang="ar">معاصر</span></h3><p><span lang="en">Current, clean, confident.</span><span lang="ar">حديث، نقي، واثق.</span></p></div>
+      <div><h3><span lang="en">International</span><span lang="ar">عالمي</span></h3><p><span lang="en">As legible in Riyadh as in London or Singapore.</span><span lang="ar">مفهوم في الرياض كما في لندن أو سنغافورة.</span></p></div>
+      <div><h3><span lang="en">Tech-literate</span><span lang="ar">متمكّن تقنيًا</span></h3><p><span lang="en">Systems, data and seamless access.</span><span lang="ar">أنظمة وبيانات ودخول سلس.</span></p></div>
+      <div><h3><span lang="en">Agile</span><span lang="ar">مرن</span></h3><p><span lang="en">Modular and quick to reconfigure.</span><span lang="ar">قابل للتعديل وإعادة التشكيل بسرعة.</span></p></div>
+      <div><h3><span lang="en">Discreet</span><span lang="ar">متحفّظ</span></h3><p><span lang="en">Curated, quiet, members first.</span><span lang="ar">منتقى، هادئ، والأولوية للأعضاء.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="bg-linen" id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="node" aria-hidden="true"></span><span lang="en">The people</span><span lang="ar">الفريق</span></p>
+      <h2><span lang="en">A good host, in both languages.</span><span lang="ar">مضيف جيد، باللغتين.</span></h2>
+      <p class="lede"><span lang="en">MQR is run like a private members' house: a small team that knows your name, your guests and how you like your morning.</span><span lang="ar">يُدار مقر كدار أعضاء خاصة: فريق صغير يعرف اسمك وضيوفك وكيف تحب أن يبدأ صباحك.</span></p>
+    </div>
+    <div class="team">
+      <article class="person lead">
+        <div class="avatar" aria-hidden="true"><svg viewBox="0 0 72 72"><rect width="72" height="72" fill="#4C1D95"/><circle cx="58" cy="58" r="5" fill="#E3C75A"/></svg><span class="ini">HK</span></div>
+        <span class="role"><span lang="en">CEO · Faydh, operator of MQR</span><span lang="ar">الرئيس التنفيذي · فيض، مشغّل مقر</span></span>
+        <h3><span lang="en">Hisham Koshak</span><span lang="ar">هشام كوشك</span></h3>
+        <p><span lang="en">Leads MQR from concept to opening, and personally hosts the Preview Salons for the Founding 100.</span><span lang="ar">يقود مقر من الفكرة إلى الافتتاح، ويستضيف بنفسه الصالونات التعريفية للمؤسسين المئة.</span></p>
+      </article>
+      <article class="person">
+        <div class="avatar mirror-rtl" aria-hidden="true"><svg viewBox="0 0 72 72"><rect width="72" height="72" fill="#EEEBF6"/><path d="M36 26 H64 V64 H52 M44 64 H28 V36" fill="none" stroke="#6A5BB8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="48" r="5" fill="#E3C75A"/></svg></div>
+        <span class="role"><span lang="en">Community</span><span lang="ar">المجتمع</span></span>
+        <h3><span lang="en">Community Manager</span><span lang="ar">مدير المجتمع</span></h3>
+        <p><span lang="en">Introductions, member onboarding and the Salon calendar.</span><span lang="ar">التعارف وتهيئة الأعضاء الجدد وجدول الصالونات.</span></p>
+        <span class="soon"><span class="node" aria-hidden="true"></span><span lang="en">Joining before opening</span><span lang="ar">ينضم قبل الافتتاح</span></span>
+      </article>
+      <article class="person">
+        <div class="avatar mirror-rtl" aria-hidden="true"><svg viewBox="0 0 72 72"><rect width="72" height="72" fill="#EEEBF6"/><rect x="10" y="10" width="30" height="30" rx="6" fill="#6A5BB8"/><circle cx="48" cy="48" r="5" fill="#E3C75A"/></svg></div>
+        <span class="role"><span lang="en">Concierge</span><span lang="ar">الكونسيرج</span></span>
+        <h3><span lang="en">Front of House</span><span lang="ar">الاستقبال</span></h3>
+        <p><span lang="en">Guests, couriers, rooms and requests, handled before you ask.</span><span lang="ar">الضيوف والشحنات والقاعات والطلبات، تُنجز قبل أن تطلب.</span></p>
+        <span class="soon"><span class="node" aria-hidden="true"></span><span lang="en">Joining before opening</span><span lang="ar">ينضم قبل الافتتاح</span></span>
+      </article>
+      <article class="person">
+        <div class="avatar mirror-rtl" aria-hidden="true"><svg viewBox="0 0 72 72"><rect width="72" height="72" fill="#EEEBF6"/><path d="M18 46a26 26 0 0 1 36 0M25 53a16 16 0 0 1 22 0" fill="none" stroke="#6A5BB8" stroke-width="5" stroke-linecap="round"/><circle cx="36" cy="60" r="4" fill="#E3C75A"/></svg></div>
+        <span class="role"><span lang="en">Workplace &amp; IT</span><span lang="ar">بيئة العمل والتقنية</span></span>
+        <h3><span lang="en">Workplace Lead</span><span lang="ar">مسؤول بيئة العمل</span></h3>
+        <p><span lang="en">Network, access control, AV and everything that keeps the floor running.</span><span lang="ar">الشبكة وأنظمة الدخول والصوتيات وكل ما يُبقي المكان يعمل بسلاسة.</span></p>
+        <span class="soon"><span class="node" aria-hidden="true"></span><span lang="en">Joining before opening</span><span lang="ar">ينضم قبل الافتتاح</span></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="bg-white" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span lang="en">Services</span><span lang="ar">الخدمات</span></p>
+      <h2><span lang="en">Arrive with a laptop. The rest is here.</span><span lang="ar">احضر حاسوبك. وكل ما عداه هنا.</span></h2>
+    </div>
+    <div class="amen">
+      <div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3><span lang="en">24/7 secure access</span><span lang="ar">دخول آمن على مدار الساعة</span></h3><p><span lang="en">Card entry and managed visitor handling.</span><span lang="ar">دخول بالبطاقة وإدارة منظمة للزوار.</span></p></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span><h3><span lang="en">Concierge reception</span><span lang="ar">استقبال وكونسيرج</span></h3><p><span lang="en">Guests welcomed, requests handled.</span><span lang="ar">استقبال الضيوف وتلبية الطلبات.</span></p></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r=".8"/></svg></span><h3><span lang="en">Business-grade network</span><span lang="ar">شبكة بمستوى الأعمال</span></h3><p><span lang="en">Dedicated internet access, firewalled.</span><span lang="ar">اتصال إنترنت مخصص ومحمي.</span></p></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><h3><span lang="en">Meeting rooms</span><span lang="ar">قاعات اجتماعات</span></h3><p><span lang="en">AV-ready, simple member booking.</span><span lang="ar">مجهزة صوتيًا ومرئيًا، وحجز سهل للأعضاء.</span></p></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><h3><span lang="en">Mail &amp; courier</span><span lang="ar">البريد والشحن</span></h3><p><span lang="en">Secure handling and delivery coordination.</span><span lang="ar">استلام آمن وتنسيق للتوصيل.</span></p></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></svg></span><h3><span lang="en">Print, scan, shred</span><span lang="ar">طباعة ومسح وإتلاف</span></h3><p><span lang="en">Managed devices, pay per use.</span><span lang="ar">أجهزة مُدارة، والدفع حسب الاستخدام.</span></p></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v3M12 3v3"/></svg></span><h3><span lang="en">Premium pantry</span><span lang="ar">ركن ضيافة راقٍ</span></h3><p><span lang="en">Coffee, tea and water, hospitality-ready.</span><span lang="ar">قهوة وشاي وماء، جاهز للضيافة.</span></p></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h6M12 15v2"/></svg></span><h3><span lang="en">Lockers &amp; storage</span><span lang="ar">خزائن وتخزين</span></h3><p><span lang="en">Optional personal storage.</span><span lang="ar">تخزين شخصي اختياري.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="bg-linen" id="location">
+  <div class="wrap loc-grid">
+    <div>
+      <div class="sec-head" style="margin-bottom:0">
+        <p class="kicker"><span class="node" aria-hidden="true"></span><span lang="en">Location</span><span lang="ar">الموقع</span></p>
+        <h2><span lang="en">Above U Walk, on its quiet eastern edge.</span><span lang="ar">فوق يو ووك، على طرفه الشرقي الهادئ.</span></h2>
+        <p class="lede"><span lang="en">First floor of U Walk, the open-air lifestyle destination on Prince Turki bin Abdulaziz Al-Awwal Road, in Riyadh's King Saud University district.</span><span lang="ar">الطابق الأول في يو ووك، الوجهة المفتوحة لنمط الحياة على طريق الأمير تركي بن عبدالعزيز الأول، في حي جامعة الملك سعود بالرياض.</span></p>
+      </div>
+      <div class="address">
+        <span class="mono">MQR · U WALK · RIYADH 12373</span>
+        <p><span lang="en">4415 Prince Turki Ibn Abdulaziz Al Awwal Rd, King Saud University, Riyadh 12373 · Short address RGSA4415</span><span lang="ar">4415 طريق الأمير تركي بن عبدالعزيز الأول، جامعة الملك سعود، الرياض 12373 · العنوان المختصر RGSA4415</span></p>
+        <div class="cta-row">
+          <a class="btn btn-ghost" href="https://maps.app.goo.gl/rQq1nY4F5p3uZDFw6" target="_blank" rel="noopener"><span lang="en">Open in Maps</span><span lang="ar">افتح في الخرائط</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div>
+      <p class="kicker" style="color:var(--muted); margin-bottom:var(--s2)"><span lang="en">Approximate drive times</span><span lang="ar">أوقات القيادة التقريبية</span></p>
+      <ul class="times">
+        <li><span><span lang="en">Diplomatic Quarter</span><span lang="ar">الحي الدبلوماسي</span></span><span class="t">~7 min</span><span class="bar"><i style="--w:35%"></i></span></li>
+        <li><span><span lang="en">Diriyah Gate</span><span lang="ar">بوابة الدرعية</span></span><span class="t">~11 min</span><span class="bar"><i style="--w:55%"></i></span></li>
+        <li><span><span lang="en">KAFD</span><span lang="ar">مركز الملك عبدالله المالي</span></span><span class="t">~14 min</span><span class="bar"><i style="--w:70%"></i></span></li>
+        <li><span><span lang="en">Ministries Complex</span><span lang="ar">مجمع الوزارات</span></span><span class="t">~16–18 min</span><span class="bar"><i style="--w:85%"></i></span></li>
+        <li><span><span lang="en">Riyadh Front · airport corridor</span><span lang="ar">واجهة الرياض · محور المطار</span></span><span class="t">~20 min</span><span class="bar"><i style="--w:100%"></i></span></li>
+      </ul>
+      <p class="loc-foot"><span lang="en">Indicative, off-peak. Car parks at both ends of U Walk; ride-hailing drop-off at the mall.</span><span lang="ar">تقديرية، خارج أوقات الذروة. مواقف سيارات في طرفي يو ووك، ونقطة نزول لتطبيقات التوصيل عند المجمع.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDING 100 -->
+<section class="bg-wash" id="founding">
+  <div class="wrap eoi-grid">
+    <div>
+      <div class="sec-head" style="margin-bottom:0">
+        <p class="kicker"><span class="node" aria-hidden="true"></span><span lang="en">The Founding 100</span><span lang="ar">المؤسسون المئة</span></p>
+        <h2><span lang="en">One hundred founding places.</span><span lang="ar">مئة مقعد تأسيسي.</span></h2>
+        <p class="lede"><span lang="en">Membership is by application and invitation. Founding members get first choice of space, a voice in the final fit-out, founding pricing and a seat at the Preview Salons.</span><span lang="ar">العضوية بالتقديم والدعوة. يحظى الأعضاء المؤسسون بأولوية اختيار المساحة، ورأي في التجهيز النهائي، وأسعار تأسيسية، ومقعد في الصالونات التعريفية.</span></p>
+      </div>
+      <ol class="journey">
+        <li><div><h3><span lang="en">Express interest</span><span lang="ar">أبدِ اهتمامك</span></h3><p><span lang="en">Tell us about your firm and the space you need.</span><span lang="ar">أخبرنا عن شركتك والمساحة التي تحتاجها.</span></p></div></li>
+        <li><div><h3><span lang="en">A conversation</span><span lang="ar">حوار تعارف</span></h3><p><span lang="en">A short meeting to make sure MQR fits how you work.</span><span lang="ar">لقاء قصير للتأكد من أن مقر يناسب طريقة عملك.</span></p></div></li>
+        <li><div><h3><span lang="en">Preview Salon</span><span lang="ar">الصالون التعريفي</span></h3><p><span lang="en">See the floor, meet the founding cohort.</span><span lang="ar">تعرّف على المكان والتقِ بالدفعة المؤسسة.</span></p></div></li>
+        <li><div><h3><span lang="en">Your invitation</span><span lang="ar">دعوتك</span></h3><p><span lang="en">A tailored offer once membership agreements open.</span><span lang="ar">عرض مخصص عند فتح باب اتفاقيات العضوية.</span></p></div></li>
+      </ol>
+    </div>
+    <div>
+      <form class="card-form" id="eoi" novalidate>
+        <div class="f-row">
+          <div class="field"><label for="f-name"><span lang="en">Full name</span><span lang="ar">الاسم الكامل</span></label><input id="f-name" name="name" autocomplete="name" required><span class="err" id="e-name" aria-live="polite"></span></div>
+          <div class="field"><label for="f-firm"><span lang="en">Firm</span><span lang="ar">الشركة</span></label><input id="f-firm" name="firm" autocomplete="organization" required><span class="err" id="e-firm" aria-live="polite"></span></div>
+        </div>
+        <div class="f-row">
+          <div class="field"><label for="f-email"><span lang="en">Email</span><span lang="ar">البريد الإلكتروني</span></label><input id="f-email" name="email" type="email" autocomplete="email" dir="ltr" required><span class="err" id="e-email" aria-live="polite"></span></div>
+          <div class="field"><label for="f-mobile"><span lang="en">Mobile</span><span lang="ar">الجوال</span></label><input id="f-mobile" name="mobile" type="tel" autocomplete="tel" dir="ltr" placeholder="+966"></div>
+        </div>
+        <fieldset class="field">
+          <legend><span lang="en">Space of interest</span><span lang="ar">المساحة المطلوبة</span></legend>
+          <div class="seg">
+            <input type="radio" name="tier" id="t-suite" value="Suite" checked><label for="t-suite">Suite</label>
+            <input type="radio" name="tier" id="t-pod" value="Pod"><label for="t-pod">Pod</label>
+            <input type="radio" name="tier" id="t-remote" value="Remote"><label for="t-remote">Remote</label>
+            <input type="radio" name="tier" id="t-salon" value="Salon"><label for="t-salon">Salon</label>
+          </div>
+        </fieldset>
+        <div class="f-row">
+          <div class="field"><label for="f-team"><span lang="en">Team size</span><span lang="ar">حجم الفريق</span></label>
+            <select id="f-team" name="team"><option>1</option><option>2–4</option><option selected>5–10</option><option>11–25</option><option>26+</option></select></div>
+          <div class="field"><label for="f-when"><span lang="en">Preferred move-in</span><span lang="ar">موعد الانتقال المفضل</span></label>
+            <select id="f-when" name="when"></select></div>
+        </div>
+        <div class="field"><label for="f-why"><span lang="en">What would make this your headquarters?</span><span lang="ar">ما الذي يجعل هذا المكان مقرك؟</span></label><textarea id="f-why" name="why"></textarea></div>
+        <label class="consent" for="f-consent"><input type="checkbox" id="f-consent" name="consent" required>
+          <span><span lang="en">I agree that MQR may use these details to contact me about membership, in line with the Saudi Personal Data Protection Law.</span><span lang="ar">أوافق على أن يستخدم مقر هذه البيانات للتواصل معي بشأن العضوية، وفق نظام حماية البيانات الشخصية.</span></span></label>
+        <span class="err" id="e-consent" aria-live="polite"></span>
+        <div><button class="btn btn-primary" type="submit"><span lang="en">Submit expression of interest</span><span lang="ar">إرسال إبداء الاهتمام</span></button></div>
+        <p class="disclaimer"><span lang="en">This expression of interest is non-binding. It reserves no space and creates no tenancy, membership or obligation for either party.</span><span lang="ar">إبداء الاهتمام هذا غير ملزم، ولا يحجز أي مساحة ولا يُنشئ أي إيجار أو عضوية أو التزام على أي من الطرفين.</span></p>
+      </form>
+      <div class="card-form form-done" id="eoiDone" hidden>
+        <p class="kicker"><span class="node" aria-hidden="true"></span><span id="doneKicker">Ready to send</span></p>
+        <h3 id="doneTitle"></h3>
+        <p class="muted" id="doneText"></p>
+        <pre id="eoiSummary"></pre>
+        <div class="row">
+          <button class="btn btn-primary" type="button" id="copySummary"><span lang="en">Copy details</span><span lang="ar">نسخ التفاصيل</span></button>
+          <button class="btn btn-ghost" type="button" id="editEoi"><span lang="en">Edit</span><span lang="ar">تعديل</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNAL TEASER -->
+<section class="bg-white j-teaser" id="notes">
+  <div class="wrap">
+    <div class="j-head">
+      <div class="sec-head" style="margin-bottom:0">
+        <p class="kicker"><span class="node" aria-hidden="true"></span><span lang="en">The Journal</span><span lang="ar">المجلة</span></p>
+        <h2><span lang="en">Notes from the headquarters.</span><span lang="ar">ملاحظات من المقر.</span></h2>
+      </div>
+      <a class="btn btn-ghost" href="@journal"><span lang="en">All articles</span><span lang="ar">جميع المقالات</span></a>
+    </div>
+    <div class="grid" id="teaserGrid"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-band on-dark" id="contact">
+  <div class="wrap">
+    <div style="display:grid; gap:var(--s2)">
+      <h2><span lang="en">Your desk is ready, soon.</span><span lang="ar">مقرك جاهز، قريبًا.</span></h2>
+      <p class="lede"><span lang="en">Tell us what you need and we'll send a tailored proposal.</span><span lang="ar">أخبرنا بما تحتاجه، وسنرسل لك عرضًا مُصمّمًا لك.</span></p>
+    </div>
+    <div class="panel">
+      <div class="c-line"><div><div class="k"><span lang="en">Email</span><span lang="ar">البريد</span></div><div class="v" id="cEmail">admin@mqr.one</div></div><button class="copy" type="button" data-copy="cEmail"><span lang="en">Copy</span><span lang="ar">نسخ</span></button></div>
+      <div class="c-line"><div><div class="k"><span lang="en">Phone</span><span lang="ar">الهاتف</span></div><div class="v" id="cPhone">+966 50 551 4184</div></div><button class="copy" type="button" data-copy="cPhone"><span lang="en">Copy</span><span lang="ar">نسخ</span></button></div>
+      <div class="c-line"><div><div class="k"><span lang="en">Visit</span><span lang="ar">الزيارة</span></div><div class="v" style="font-weight:500; font-size:15px"><span lang="en">By appointment · U Walk, Riyadh</span><span lang="ar">بموعد مسبق · يو ووك، الرياض</span></div></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site on-dark">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div style="display:grid; gap:var(--s2); align-content:start">
+        <img class="foot-logo" src="assets/logo/MQR_horizontal_dark.svg" alt="MQR · مقر" width="146" height="64">
+        <p style="max-width:40ch"><span lang="en">The headquarters for people who could work anywhere, and choose to work here.</span><span lang="ar">المقر لمن يستطيع العمل في أي مكان، ويختار أن يعمل هنا.</span></p>
+      </div>
+      <div><h4><span lang="en">Spaces</span><span lang="ar">المساحات</span></h4><ul><li><a href="#spaces">MQR Suite</a></li><li><a href="#spaces">MQR Pod</a></li><li><a href="#spaces">MQR Remote</a></li><li><a href="#spaces">MQR Salon</a></li></ul></div>
+      <div><h4><span lang="en">MQR</span><span lang="ar">مقر</span></h4><ul><li><a href="#floor"><span lang="en">Floor map</span><span lang="ar">مخطط الطابق</span></a></li><li><a href="#team"><span lang="en">Team</span><span lang="ar">الفريق</span></a></li><li><a href="#founding"><span lang="en">Founding 100</span><span lang="ar">المؤسسون المئة</span></a></li><li><a href="@journal"><span lang="en">Journal</span><span lang="ar">المجلة</span></a></li></ul></div>
+      <div><h4><span lang="en">Visit</span><span lang="ar">الزيارة</span></h4><ul><li><span lang="en">U Walk, first floor</span><span lang="ar">يو ووك، الطابق الأول</span></li><li><span lang="en">King Saud University district</span><span lang="ar">حي جامعة الملك سعود</span></li><li><span lang="en">Riyadh 12373</span><span lang="ar">الرياض 12373</span></li></ul></div>
+    </div>
+    <div class="legal">
+      <span><span lang="en">Operated by Faydh Business Incubators &amp; Accelerators Co. · CR 4030364546</span><span lang="ar">تُشغّله شركة فيض لحاضنات ومسرعات الأعمال · س.ت 4030364546</span></span>
+      <span class="gold">The Headquarters · U Walk · Riyadh</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="node" aria-hidden="true"></span><span id="toastText"></span></div>
+
+<script>
+(function(){
+  var root = document.documentElement, cfg = window.MQR || {};
+  var dbar = document.getElementById('draftbar'); if (dbar && !cfg.showDraftBar) dbar.hidden = true;
+  var ce = document.getElementById('cEmail'); if (ce) ce.textContent = cfg.email || '';
+  var cp = document.getElementById('cPhone'); if (cp) cp.textContent = cfg.phone || '';
+  function L(en, ar){ return root.lang === 'ar' ? ar : en; }
+
+  /* ---------- FLOOR MAP DATA (simplified from as-built drawing, 07-09-2025 / rev. 25-11-2026) ---------- */
+  var ZONES = {
+    suite:   {en:'Private suites',        ar:'الأجنحة الخاصة',        fill:'#E9E3F8', stroke:'#C9BEEA', text:'#4C1D95'},
+    exec:    {en:'Executive suite',       ar:'الجناح التنفيذي',       fill:'#D9CEF5', stroke:'#B5A6E6', text:'#4C1D95'},
+    open:    {en:'Open floor & Salon',    ar:'المساحة المفتوحة والصالون', fill:'#FBF5DC', stroke:'#E8D9A0', text:'#7A6420'},
+    quiet:   {en:'Quiet zone & pods',     ar:'المنطقة الهادئة والأركان', fill:'#E1EEF0', stroke:'#B9D3D8', text:'#1F5560'},
+    meet:    {en:'Boardroom',             ar:'قاعة المجلس',            fill:'#F3E4EC', stroke:'#DDBFD0', text:'#6E2A4E'},
+    arrive:  {en:'Reception & lounge',    ar:'الاستقبال والصالة',      fill:'#4C1D95', stroke:'#4C1D95', text:'#FFFFFF'},
+    service: {en:'Services',              ar:'الخدمات',                fill:'#EFEDF3', stroke:'#DCD6E8', text:'#5A5470'}
+  };
+  var IMG = {suite:'private-suite-window-web.jpg', exec:'private-suite-greenwall-web.jpg', open:'open-plan-desks-web.jpg', quiet:'pods-lounge-web.jpg', meet:'boardroom-web.jpg', arrive:'reception-web.jpg', service:'lounge-nook-web.jpg'};
+  var DESC = {
+    suite:  ['A private, lockable suite on the glass line, furnished and ready on arrival. Suites can be combined for larger teams.','جناح خاص مغلق على الواجهة الزجاجية، مؤثث وجاهز عند الوصول. يمكن دمج الأجنحة للفرق الأكبر.'],
+    exec:   ['The corner suite: the largest private room on the north side, set apart for a leadership team.','الجناح الركني: أكبر غرفة خاصة في الجهة الشمالية، مخصص لفريق قيادي.'],
+    open:   ['The central hall under a 4.70 m ceiling. Open desks by day; the MQR Salon by evening.','القاعة المركزية تحت سقف بارتفاع 4.70 م. مكاتب مفتوحة نهارًا، وصالون مقر مساءً.'],
+    quiet:  ['A glass-fronted quiet zone behind sliding doors. Dedicated MQR Pods for deep work.','منطقة هادئة بواجهة زجاجية خلف أبواب منزلقة. أركان مقر المخصصة للعمل المركّز.'],
+    meet:   ['A private boardroom for investor updates, client presentations and board meetings.','قاعة اجتماعات خاصة لعروض المستثمرين والعملاء واجتماعات مجالس الإدارة.'],
+    arrive: ['Where you arrive. Concierge, guest lounge and the first coffee of the day.','حيث تصل. الكونسيرج وصالة الضيوف وأول قهوة في يومك.'],
+    service:['Washrooms, pantry and kitchen, archive and lockers, stairs and building services.','دورات المياه والمطبخ وركن الضيافة، والأرشيف والخزائن، والسلالم وخدمات المبنى.']
+  };
+  // [id, zone, x, y, w, h, areaM2 | null, ceiling m | null]
+  var ROOMS = [
+    ['16','suite',   7,  5,133,298, 34.80, 3.00], ['15','suite', 142,  5,123,298, 32.18, 3.00],
+    ['14','suite', 267,  5,248,298, 66.75, 3.00], ['13','suite', 519,  5,247,298, 66.75, 3.00],
+    ['12','suite', 770,  5,248,298, 66.75, 3.00], ['11','suite',1022,  5,246,298, 66.75, 3.00],
+    ['17','exec', 1272,  5,262,285, 64.56, 3.00],
+    ['18','meet', 1277,377,257, 88, 33.63, null],
+    ['19','arrive',1277,471,257,392,102.39, 3.75],
+    ['20','quiet', 1025,390,245,460, 95.09, null],
+    ['21','open',  402,377,618,520, 243,   4.70],
+    ['W', 'service', 92,383,306,472, null, null],
+    ['01','suite',  57,937, 83,193, null, 3.00], ['02','suite', 142,937,126,193, null, 3.00],
+    ['03','suite', 272,937,119,296, 30.19, 3.00], ['04','suite', 395,937,120,296, 30.19, 3.00],
+    ['05','suite', 519,937,121,296, 30.19, 3.00], ['06','suite', 644,937,122,296, 30.19, 3.00],
+    ['07','suite', 770,937,120,296, 30.19, 3.00], ['08','suite', 894,937,124,296, 30.19, 3.00],
+    ['09','suite',1022,937,121,296, 30.19, 3.00], ['10','suite',1147,937,121,296, 30.19, 3.00],
+    ['SW','service',  7,1133,215,100, null, null],
+    ['E', 'service',1277,933,257,300, null, null]
+  ];
+  var NS = 'http://www.w3.org/2000/svg', svg = document.getElementById('mapSvg');
+  function el(t, a, p){ var e = document.createElementNS(NS, t); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
+  // shell + corridors
+  el('rect', {x:0, y:0, width:1540, height:1240, rx:14, fill:'#FFFFFF', stroke:'#14101F', 'stroke-width':4}, svg);
+  el('rect', {x:0, y:305, width:1272, height:72, fill:'#F7F5FB'}, svg);
+  el('rect', {x:0, y:897, width:1272, height:40, fill:'#F7F5FB'}, svg);
+  var cor = el('text', {x:640, y:347, 'text-anchor':'middle', 'font-family':'JetBrains Mono, monospace', 'font-size':18, 'letter-spacing':'4', fill:'#B9B3CC'}, svg); cor.textContent = 'CORRIDOR';
+  // structural columns (as-built grid)
+  [[7,305],[267,305],[519,305],[770,305],[1022,305],[1272,305],[1534,305],[519,610],[770,610],[1022,610],[1272,610],[1534,610],[7,903],[267,903],[519,903],[770,903],[1022,903],[1272,903],[1534,903],[7,10],[267,10],[519,10],[770,10],[1022,10],[1272,10],[1534,10]].forEach(function(c){ el('rect',{x:c[0]-9,y:c[1]-9,width:18,height:18,rx:3,fill:'#14101F',opacity:.85},svg); });
+  var gRooms = el('g', {}, svg);
+  var nodes = {};
+  ROOMS.forEach(function(r, i){
+    var z = ZONES[r[1]], isSvc = r[1] === 'service';
+    var g = el('g', {class:'room in', tabindex: isSvc && r[0] !== 'W' ? -1 : 0, role:'button', 'data-id':r[0], 'data-zone':r[1], style:'animation-delay:'+(i*28)+'ms'}, gRooms);
+    el('rect', {class:'r', x:r[2]+4, y:r[3]+4, width:r[4]-8, height:r[5]-8, rx:8, fill:z.fill, stroke:z.stroke}, g);
+    var cx = r[2] + r[4]/2, cy = r[3] + r[5]/2;
+    var label = isSvc ? 'SERVICES' : (r[0].length === 2 && !isNaN(r[0]) ? (r[1]==='open'?'HALL':r[1]==='quiet'?'QUIET':r[1]==='meet'?'BOARD':r[1]==='arrive'?'ARRIVE':'S'+r[0]) : r[0]);
+    if (r[1] === 'exec') label = 'S17 · EXEC';
+    var tc = el('text', {class:'code', x:cx, y:cy - (r[6] ? 6 : -8), 'text-anchor':'middle', fill:z.text}, g); tc.textContent = label;
+    if (r[4] < 100) tc.setAttribute('font-size','17'); if (r[4] < 130 && r[6]) { tc.setAttribute('font-size','20'); }
+    if (r[6]) { var ta = el('text', {class:'area', x:cx, y:cy + 22, 'text-anchor':'middle', fill:z.text}, g); ta.textContent = (r[0]==='21'?'≈':'') + r[6].toFixed(r[6] % 1 ? 2 : 0) + ' m²'; }
+    nodes[r[0]] = {g:g, r:r};
+  });
+  // arrival marker in reception
+  var pin = el('g', {'pointer-events':'none'}, svg);
+  el('circle', {class:'pin-pulse', cx:1405, cy:800, r:12, fill:'none', stroke:'#E3C75A', 'stroke-width':3}, pin);
+  el('circle', {cx:1405, cy:800, r:12, fill:'#E3C75A'}, pin);
+  var pinT = el('text', {x:1405, y:836, 'text-anchor':'middle', 'font-family':'JetBrains Mono, monospace', 'font-size':16, 'letter-spacing':'2', fill:'#FFFFFF'}, pin); pinT.textContent = 'YOU ARRIVE';
+  // stairs marks
+  [[1405,1090]].forEach(function(s){ var t = el('text',{x:s[0],y:s[1],'text-anchor':'middle','font-family':'JetBrains Mono, monospace','font-size':15,fill:'#9A93B0','letter-spacing':'2'},svg); t.textContent='STAIRS ↑'; });
+
+  // filters
+  var fWrap = document.getElementById('filters'), active = null;
+  var fz = ['suite','open','quiet','meet','arrive','service'];
+  function drawFilters(){
+    fWrap.innerHTML = '';
+    var all = document.createElement('button'); all.type='button'; all.setAttribute('aria-pressed', active ? 'false':'true'); all.textContent = L('All','الكل');
+    all.onclick = function(){ setFilter(null); }; fWrap.appendChild(all);
+    fz.forEach(function(k){
+      var b = document.createElement('button'); b.type='button'; b.setAttribute('aria-pressed', active===k ? 'true':'false');
+      var i = document.createElement('i'); i.style.background = ZONES[k].fill; i.style.border = '1px solid ' + ZONES[k].stroke; b.appendChild(i);
+      b.appendChild(document.createTextNode(L(ZONES[k].en, ZONES[k].ar)));
+      b.onclick = function(){ setFilter(active === k ? null : k); }; fWrap.appendChild(b);
+    });
+  }
+  function setFilter(k){
+    active = k; svg.classList.toggle('filtering', !!k);
+    Object.keys(nodes).forEach(function(id){ var z = nodes[id].r[1]; nodes[id].g.classList.toggle('match', !!k && (z === k || (k === 'suite' && z === 'exec'))); });
+    drawFilters();
+    if (k) { var first = ROOMS.filter(function(r){ return r[1] === k || (k==='suite' && r[1]==='exec'); })[0]; if (first) select(first[0]); }
+  }
+  // panel
+  var sel = '21';
+  function select(id){
+    sel = id; Object.keys(nodes).forEach(function(k){ nodes[k].g.classList.toggle('sel', k === id); });
+    var r = nodes[id].r, z = ZONES[r[1]];
+    var code = r[1]==='service' ? 'MQR·SVC' : r[1]==='open' ? 'MQR·HALL · OFF 21' : r[1]==='quiet' ? 'MQR·QUIET · OFF 20' : r[1]==='meet' ? 'MQR·BOARD · OFF 18' : r[1]==='arrive' ? 'MQR·ARRIVE · OFF 19' : 'MQR·S' + id + ' · OFF ' + id;
+    document.getElementById('rpCode').textContent = code;
+    document.getElementById('rpSw').style.background = z.fill; document.getElementById('rpSw').style.border = '1px solid ' + z.stroke;
+    var title = L(z.en, z.ar); if (r[1] === 'suite') title = L('Private suite ', 'جناح خاص ') + id;
+    document.getElementById('rpTitle').textContent = title;
+    document.getElementById('rpArea').textContent = r[6] ? ((id==='21'?'≈':'') + r[6].toFixed(r[6] % 1 ? 2 : 0) + ' m²') : '—';
+    document.getElementById('rpCeil').textContent = r[7] ? r[7].toFixed(2) + ' m' : '—';
+    document.getElementById('rpAreaK').textContent = L('Area', 'المساحة');
+    document.getElementById('rpCeilK').textContent = L('Ceiling', 'ارتفاع السقف');
+    document.getElementById('rpDesc').textContent = L(DESC[r[1]][0], DESC[r[1]][1]);
+    document.getElementById('rpNote').textContent = L('Areas from the as-built drawing; final areas confirmed at offer. Image is an illustrative render.', 'المساحات من رسومات التنفيذ، وتُؤكَّد المساحات النهائية عند العرض. الصورة تصور تصميمي.');
+    var img = document.getElementById('rpImg'); var src = 'assets/photos/' + IMG[r[1]];
+    if (img.getAttribute('src') !== src) img.setAttribute('src', src);
+    img.alt = L('Illustrative render: ', 'تصور تصميمي: ') + L(z.en, z.ar);
+  }
+  Object.keys(nodes).forEach(function(id){
+    var g = nodes[id].g;
+    g.addEventListener('click', function(){ select(id); });
+    g.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(id); } });
+    var t = el('title', {}, g); t.textContent = id;
+  });
+
+
+  /* ---------- tenants marquee ----------
+     Add a tenant: push {name, src} (logo file in assets/tenants/) — or {name, text, ar} as a temporary stand-in. */
+  var TENANTS = [
+    {name:'HAYKALAH', src:'assets/tenants/haykalah.png'},
+    {name:'APEX', src:'assets/tenants/apex.svg'},
+    {name:'AS3A', text:'AS3A', ar:'أسعى'}
+  ];
+  function tile(t, dup){
+    var d = document.createElement('div'); d.className = 'logo-tile' + (dup ? ' dup' : '');
+    if (t.src) { var i = document.createElement('img'); i.src = t.src; i.alt = dup ? '' : t.name; i.loading = 'eager'; d.appendChild(i); }
+    else { var w = document.createElement('div'); w.className = 'wordmark'; w.innerHTML = '<b></b><span></span>'; w.firstChild.textContent = t.text; w.lastChild.textContent = t.ar || ''; d.appendChild(w); if (!dup) d.setAttribute('aria-label', t.name); }
+    if (dup) d.setAttribute('aria-hidden','true');
+    return d;
+  }
+  document.querySelectorAll('.mq-track').forEach(function(track){
+    var row = +track.dataset.row, list = TENANTS.slice();
+    if (row === 1) list.reverse();
+    // fill: repeat set until wide enough, then duplicate once for a seamless -50% loop
+    var reps = Math.max(3, Math.ceil(10 / list.length));
+    for (var half = 0; half < 2; half++)
+      for (var r = 0; r < reps; r++)
+        list.forEach(function(t){ track.appendChild(tile(t, row === 1 || half === 1 || r > 0)); });
+  });
+
+  /* ---------- move-in months: current month + next 11, then Flexible ---------- */
+  window.monthOptions = function monthOptions(){
+    var selEl = document.getElementById('f-when'); if (!selEl) return;
+    var keep = selEl.value, now = new Date(), html = '';
+    var loc = root.lang === 'ar' ? 'ar-u-ca-gregory-nu-latn' : 'en-GB';
+    for (var i = 0; i < 12; i++) {
+      var d = new Date(now.getFullYear(), now.getMonth() + i, 1);
+      var val = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+      var label;
+      try { label = d.toLocaleDateString(loc, {month:'long', year:'numeric'}); } catch(e) { label = val; }
+      if (i === 0) label += L(' (this month)', ' (الشهر الحالي)');
+      html += '<option value="' + val + '">' + label + '</option>';
+    }
+    html += '<option value="flexible">' + L('Flexible', 'مرن') + '</option>';
+    selEl.innerHTML = html;
+    if (keep && selEl.querySelector('option[value="' + keep + '"]')) selEl.value = keep;
+  };
+  var monthOptions = window.monthOptions;
+
+  /* ---------- language ---------- */
+  function setLang(l){
+    root.lang = l; root.dir = (l === 'ar') ? 'rtl' : 'ltr';
+    document.title = (l === 'ar') ? 'مقر · MQR' : 'MQR · مقر';
+    try { localStorage.setItem('mqr-lang', l); } catch(e){}
+    drawFilters(); select(sel);
+    if (window.monthOptions) monthOptions();
+    document.getElementById('doneKicker').textContent = L('Ready to send', 'جاهز للإرسال');
+  }
+  var initial = root.getAttribute('data-static') ? (root.lang || 'en') : 'en';
+  if (!root.getAttribute('data-static')) { if (location.hash === '#ar') initial = 'ar'; else { try { initial = localStorage.getItem('mqr-lang') || 'en'; } catch(e){} } }
+  setLang(initial);
+  monthOptions();
+  var lb = document.getElementById('langBtn'); if (lb && lb.tagName === 'BUTTON') lb.addEventListener('click', function(){ setLang(root.lang === 'ar' ? 'en' : 'ar'); });
+
+  /* ---------- toast + copy ---------- */
+  var toast = document.getElementById('toast'), tt = document.getElementById('toastText'), tmr;
+  function say(en, ar){ tt.textContent = L(en, ar); toast.classList.add('show'); clearTimeout(tmr); tmr = setTimeout(function(){ toast.classList.remove('show'); }, 2200); }
+  function copyText(text, node){
+    function fallback(){ if (!node) return; var r = document.createRange(); r.selectNodeContents(node); var s = getSelection(); s.removeAllRanges(); s.addRange(r); say('Selected. Press Ctrl/⌘+C to copy.', 'تم التحديد. اضغط Ctrl/⌘+C للنسخ.'); }
+    try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function(){ say('Copied', 'تم النسخ'); }, fallback); else fallback(); } catch(e){ fallback(); }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click', function(){ var n = document.getElementById(b.getAttribute('data-copy')); copyText(n.textContent.trim(), n); }); });
+
+  /* ---------- mark legend ---------- */
+  var fig = document.getElementById('planFig'), btns = document.querySelectorAll('.legend button');
+  btns.forEach(function(b){
+    function on(){ fig.setAttribute('data-focus', b.dataset.part); }
+    function off(){ var p = document.querySelector('.legend button[aria-pressed="true"]'); if (p) fig.setAttribute('data-focus', p.dataset.part); else fig.removeAttribute('data-focus'); }
+    b.addEventListener('mouseenter', on); b.addEventListener('focus', on); b.addEventListener('mouseleave', off); b.addEventListener('blur', off);
+    b.addEventListener('click', function(){ var was = b.getAttribute('aria-pressed') === 'true'; btns.forEach(function(x){ x.setAttribute('aria-pressed','false'); }); if (!was) b.setAttribute('aria-pressed','true'); off(); });
+  });
+
+  /* ---------- expression of interest ---------- */
+  var form = document.getElementById('eoi'), done = document.getElementById('eoiDone');
+  function msg(id, en, ar){ document.getElementById(id).textContent = en ? L(en, ar) : ''; }
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var f = form.elements, ok = true;
+    [['name','e-name'],['firm','e-firm']].forEach(function(p){ var v = f[p[0]].value.trim(); f[p[0]].setAttribute('aria-invalid', v ? 'false':'true'); if (!v) { ok = false; msg(p[1], 'Please fill this in.', 'يرجى تعبئة هذا الحقل.'); } else msg(p[1]); });
+    var em = f.email.value.trim(), emOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em);
+    f.email.setAttribute('aria-invalid', emOk ? 'false':'true');
+    if (!emOk) { ok = false; msg('e-email', 'Enter an email like name@firm.com.', 'أدخل بريدًا مثل name@firm.com.'); } else msg('e-email');
+    if (!f.consent.checked) { ok = false; msg('e-consent', 'Tick the consent box so we can contact you.', 'يرجى الموافقة حتى نتمكن من التواصل معك.'); } else msg('e-consent');
+    if (!ok) { (form.querySelector('[aria-invalid="true"]') || f.consent).focus(); return; }
+    var data = {name:f.name.value.trim(), firm:f.firm.value.trim(), email:em, mobile:f.mobile.value.trim(), tier:form.querySelector('input[name="tier"]:checked').value, team:f.team.value, moveIn:f.when.value, why:f.why.value.trim(), language:root.lang, nonBinding:true};
+    document.getElementById('eoiSummary').textContent = 'MQR · Founding 100 — Expression of Interest (non-binding)\n\nName: ' + data.name + '\nFirm: ' + data.firm + '\nEmail: ' + data.email + '\nMobile: ' + (data.mobile || '—') + '\nSpace: ' + data.tier + '\nTeam size: ' + data.team + '\nMove-in: ' + data.moveIn + '\nWhat would make this your headquarters?\n' + (data.why || '—');
+    function showDone(sent){
+      document.getElementById('doneKicker').textContent = sent ? L('Received', 'تم الاستلام') : L('Ready to send', 'جاهز للإرسال');
+      document.getElementById('doneTitle').textContent = sent ? L('Received.', 'وصلنا اهتمامك.') : L('Send these details to ', 'أرسل هذه التفاصيل إلى ') + cfg.email;
+      document.getElementById('doneText').textContent = sent ? L('The MQR team will be in touch.', 'سيتواصل معك فريق مقر.') : L('Copy the details below and email them to us. Nothing has been sent yet.', 'انسخ التفاصيل أدناه وأرسلها بالبريد الإلكتروني. لم يُرسل أي شيء بعد.');
+      form.hidden = true; done.hidden = false; done.scrollIntoView({behavior:'smooth', block:'nearest'});
+    }
+    if (cfg.formEndpoint) fetch(cfg.formEndpoint, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify(data)}).then(function(r){ showDone(r.ok); }).catch(function(){ showDone(false); });
+    else showDone(false);
+  });
+  document.getElementById('copySummary').addEventListener('click', function(){ var n = document.getElementById('eoiSummary'); copyText(n.textContent, n); });
+  document.getElementById('editEoi').addEventListener('click', function(){ done.hidden = true; form.hidden = false; form.elements.name.focus(); });
+})();
+</script>

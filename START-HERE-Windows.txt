@@ -9,7 +9,7 @@ WHAT IS IN THIS FOLDER
                posts.py   - the Journal articles (English + Arabic)
                build.py   - rebuilds docs\ from the source
   assets\    Brand logos, patterns, fonts, renders, tenant logos
-  .git\      Version history, linked to github.com/haakoshak/mqr-one
+  .git\      Version history, linked to github.com/hkoshakhayk/mqr-one
 
 SUGGESTED LOCATION
   Unzip to:  C:\Projects\mqr-one   (or any folder you like)
@@ -26,13 +26,13 @@ TO REBUILD THE SITE YOURSELF (optional)
        python src\build.py
   3. Push to GitHub (GitHub Desktop or: git add -A, git commit -m "update", git push).
 
-STILL TO DO TO GO LIVE
+LIVE SETUP (done 29 Nov 2026; repo is github.com/hkoshakhayk/mqr-one)
   - GitHub: repo Settings > Pages > Deploy from branch: main, folder /docs; custom domain mqr.one
   - DNS at the mqr.one registrar:
       A    @    185.199.108.153
       A    @    185.199.109.153
       A    @    185.199.110.153
       A    @    185.199.111.153
-      CNAME www haakoshak.github.io
+      CNAME www hkoshakhayk.github.io
 
 Contact on the site: admin@mqr.one

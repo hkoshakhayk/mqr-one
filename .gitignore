@@ -2,6 +2,7 @@ preview/
 plan/
 _preview.html
 *.zip
-index.html
+/index.html
 assets/photos/*.png
 __pycache__/
+CLAUDE.md

@@ -1,0 +1,38 @@
+MQR.ONE project - getting started on your PC
+=============================================
+
+WHAT IS IN THIS FOLDER
+  docs\      The finished website (this is what GitHub Pages publishes to https://mqr.one)
+             Open docs\index.html in Chrome to view it offline (English); docs\ar\index.html for Arabic.
+  src\       Source files:
+               home.html  - the home page (English + Arabic in one file)
+               posts.py   - the Journal articles (English + Arabic)
+               build.py   - rebuilds docs\ from the source
+  assets\    Brand logos, patterns, fonts, renders, tenant logos
+  .git\      Version history, linked to github.com/haakoshak/mqr-one
+
+SUGGESTED LOCATION
+  Unzip to:  C:\Projects\mqr-one   (or any folder you like)
+
+TO KEEP WORKING WITH CLAUDE ON THIS PC
+  1. Install Claude Desktop (claude.ai/download) and open Claude Code in it.
+  2. Choose this folder (C:\Projects\mqr-one) as the project folder.
+  3. Ask for changes there; Claude can rebuild and push to GitHub from your PC.
+
+TO REBUILD THE SITE YOURSELF (optional)
+  1. Install Python 3 from python.org (tick "Add Python to PATH").
+  2. In this folder, open a terminal and run:
+       pip install beautifulsoup4
+       python src\build.py
+  3. Push to GitHub (GitHub Desktop or: git add -A, git commit -m "update", git push).
+
+STILL TO DO TO GO LIVE
+  - GitHub: repo Settings > Pages > Deploy from branch: main, folder /docs; custom domain mqr.one
+  - DNS at the mqr.one registrar:
+      A    @    185.199.108.153
+      A    @    185.199.109.153
+      A    @    185.199.110.153
+      A    @    185.199.111.153
+      CNAME www haakoshak.github.io
+
+Contact on the site: admin@mqr.one

@@ -140,6 +140,9 @@ def business_ld(L):
       "geo": {"@type": "GeoCoordinates", "latitude": 24.73908, "longitude": 46.62882},
       "hasMap": "https://maps.app.goo.gl/rQq1nY4F5p3uZDFw6",
       "parentOrganization": {"@type": "Organization", "name": "Faydh Business Incubators & Accelerators Co."},
+      "sameAs": ["https://www.instagram.com/mqr.one/", "https://x.com/MQRONE1", "https://www.snapchat.com/add/mqr.one",
+                 "https://www.tiktok.com/@mqr.one", "https://www.linkedin.com/company/mqr-one",
+                 "https://www.youtube.com/@mqr_one", "https://www.facebook.com/mqr1one"],
       "inLanguage": ["en", "ar"]}
 
 def page(L, here, head_html, body_html):

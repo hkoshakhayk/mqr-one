@@ -501,6 +501,21 @@ html[dir="rtl"] .mirror-rtl{transform:scaleX(-1)}
 .breadcrumb li+li::before{content:"/"; margin-inline-end:8px; color:var(--linen-line)}
 a.lang{display:inline-flex; align-items:center; text-decoration:none}
 
+
+/* Footer social row — on every page (part of the shared footer template) */
+.social{margin-top:var(--s6); padding-top:var(--s4); border-top:1px solid var(--ink-line); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--s3)}
+.social .lbl{display:grid; gap:4px}
+.social .lbl b{color:var(--white); font-size:16px; font-weight:600}
+.social .lbl span{font-family:var(--f-mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted-dk)}
+html[lang="ar"] .social .lbl span{font-family:var(--f-ar); letter-spacing:0; text-transform:none; font-size:13px}
+.social ul{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:10px}
+.social a{width:46px; height:46px; border-radius:8px; display:grid; place-items:center; border:1px solid var(--ink-line); background:var(--ink-2); color:var(--white); transition:background-color .2s, border-color .2s, transform .2s}
+.social a:hover{background:var(--purple); border-color:var(--gold); transform:translateY(-2px)}
+.social a:focus-visible{outline:2px solid var(--signal); outline-offset:3px}
+.social svg{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.social svg .f{fill:currentColor; stroke:none}
+@media (max-width:599px){ .social{justify-content:flex-start} .social ul{gap:6px} .social a{width:44px; height:44px} }
+
 /* Arabic never takes the mono face or letter-spacing: it would break letter joining */
 html[lang="ar"] .kicker, html[lang="ar"] .chip, html[lang="ar"] .fact .k, html[lang="ar"] .c-line .k,
 html[lang="ar"] .loc-foot, html[lang="ar"] .plan-figure .caption, html[lang="ar"] .legal,
@@ -559,6 +574,10 @@ window.MQR = { showDraftBar: false, formEndpoint: "", email: "admin@mqr.one", ph
 <div><h4><span>Spaces</span></h4><ul><li><a href="../#spaces">MQR Suite</a></li><li><a href="../#spaces">MQR Pod</a></li><li><a href="../#spaces">MQR Remote</a></li><li><a href="../#spaces">MQR Salon</a></li></ul></div>
 <div><h4><span>MQR</span></h4><ul><li><a href="../#floor"><span>Floor map</span></a></li><li><a href="../#team"><span>Team</span></a></li><li><a href="../#founding"><span>Founding 100</span></a></li><li><a href="../journal/"><span>Journal</span></a></li></ul></div>
 <div><h4><span>Visit</span></h4><ul><li><span>U Walk, first floor</span></li><li><span>King Saud University district</span></li><li><span>Riyadh 12373</span></li></ul></div>
+</div>
+<div class="social">
+<div class="lbl"><b><span>Follow MQR</span></b><span><span>Find us on every channel</span></span></div>
+<ul aria-label="MQR social media"><li><a aria-label="MQR on Instagram (@mqr.one)" href="https://www.instagram.com/mqr.one/" rel="me noopener" target="_blank" title="Instagram · @mqr.one"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="17" rx="5" width="17" x="3.5" y="3.5"></rect><circle cx="12" cy="12" r="3.8"></circle><circle class="f" cx="17.3" cy="6.7" r="1.1"></circle></svg></a></li><li><a aria-label="MQR on X (@MQRONE1)" href="https://x.com/MQRONE1" rel="me noopener" target="_blank" title="X · @MQRONE1"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4.5 4h4.2l10.8 16h-4.2z"></path><path d="M19.2 4l-6.4 7.3M4.8 20l6.4-7.3"></path></svg></a></li><li><a aria-label="MQR on Snapchat (mqr.one)" href="https://www.snapchat.com/add/mqr.one" rel="me noopener" target="_blank" title="Snapchat · mqr.one"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 3.6c-2.9 0-4.9 2.1-4.9 5v2.3l-1.5.4c-.6.2-.6.9 0 1.1l1.3.5c-.5 1.6-1.6 2.8-3.1 3.4.4.9 1.4 1.1 2.5 1.2l.4 1.2 1.6-.2c.9 0 1.7 1.3 3.7 1.3s2.8-1.3 3.7-1.3l1.6.2.4-1.2c1.1-.1 2.1-.3 2.5-1.2-1.5-.6-2.6-1.8-3.1-3.4l1.3-.5c.6-.2.6-.9 0-1.1l-1.5-.4V8.6c0-2.9-2-5-4.9-5z"></path></svg></a></li><li><a aria-label="MQR on TikTok (@mqr.one)" href="https://www.tiktok.com/@mqr.one" rel="me noopener" target="_blank" title="TikTok · @mqr.one"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14.2 3.5v11.2a3.7 3.7 0 1 1-3.7-3.7"></path><path d="M14.2 3.5c.5 2.5 2.3 4.2 4.9 4.4"></path></svg></a></li><li><a aria-label="MQR on LinkedIn (mqr-one)" href="https://www.linkedin.com/company/mqr-one" rel="me noopener" target="_blank" title="LinkedIn · mqr-one"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="17" rx="3" width="17" x="3.5" y="3.5"></rect><path d="M8 10.5v6M8 7.6v.01M11.6 16.5v-6M11.6 13.2c0-1.6 1.1-2.7 2.5-2.7s2.4 1 2.4 2.7v3.3"></path></svg></a></li><li><a aria-label="MQR on YouTube (@mqr_one)" href="https://www.youtube.com/@mqr_one" rel="me noopener" target="_blank" title="YouTube · @mqr_one"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="12.4" rx="4" width="18.4" x="2.8" y="5.8"></rect><path class="f" d="M10.4 9.3l4.6 2.7-4.6 2.7z"></path></svg></a></li><li><a aria-label="MQR on Facebook (mqr1one)" href="https://www.facebook.com/mqr1one" rel="me noopener" target="_blank" title="Facebook · mqr1one"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8.8"></circle><path d="M13.4 20.6v-7.1h2.3l.3-2.6h-2.6V9.4c0-.8.3-1.3 1.4-1.3h1.3V5.8c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5v1.7H8.5v2.6h2.2v7.1"></path></svg></a></li></ul>
 </div>
 <div class="legal">
 <span><span>Operated by Faydh Business Incubators &amp; Accelerators Co. · CR 4030364546</span></span>
